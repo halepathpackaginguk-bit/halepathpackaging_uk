@@ -2,7 +2,6 @@
 
 ?>
 <?php get_template_part('template-parts/main-banner'); ?>
-<?php //get_template_part('template-parts/home-brands'); ?>
 <?php get_template_part('template-parts/woo/product-brand_slider'); ?>
 <?php //get_template_part('template-parts/home-halloween'); ?>
 <?php get_template_part('template-parts/about-imgscroll'); ?>
@@ -10,7 +9,8 @@
 <?php get_template_part('template-parts/home-cta'); ?>
 <?php get_template_part('template-parts/home-offset'); ?>
 <?php get_template_part('template-parts/home-trusted'); ?>
-<?php //get_template_part('template-parts/home-corrugated'); ?>
+<?php get_template_part('template-parts/home-brands'); ?>
+<?php get_template_part('template-parts/home-corrugated'); ?>
 <?php get_template_part('template-parts/circular-slider'); ?>
 <?php get_template_part('template-parts/finishing-tabs', ); ?>
 <?php get_template_part('template-parts/client-success'); ?>

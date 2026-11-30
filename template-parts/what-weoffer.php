@@ -1,4 +1,3 @@
-
 <?php
 $packaging_content = [
     [
@@ -39,28 +38,21 @@ $packaging_content = [
 
             <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4 sm:mb-32 mb-10 sm:-mt-48 -mt-36">
 
-                <?php foreach ($packaging_content as $idx => $item) : ?>
+                <?php foreach ($packaging_content as $idx => $item): ?>
 
-                    <div class="service_box ms:h-[520px] h-[380px] sm:p-5 p-2 bg-white/5 backdrop-blur-[10px]">
-
-                        <div
-                            class="h-full w-full bg-no-repeat bg-center bg-cover flex items-end justify-end pt-6 pb-1"
-                            style="background-image: url('<?php echo esc_url(get_template_directory_uri() . '/assets/images/eco/' . ($idx + 1) . '.jpg'); ?>');"
-                        >
-
+                    <div class="service_box sm:p-5 p-2 bg-white/5 backdrop-blur-[10px]">
+                        <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/eco/' . ($idx + 1) . '.jpg'); ?>"
+                            alt="img" class="feature" />
+                        <div class="w-full bg-no-repeat bg-center bg-cover flex items-end justify-end pb-1">
                             <div class="service_inner">
                                 <div class="content">
 
                                     <h5 class="group">
                                         <?php echo esc_html($item['title']); ?>
 
-                                        <img
-                                            src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/about-page/li_move-up-right.svg'); ?>"
-                                            alt=""
-                                            class="group-hover:scale-110 transition-all duration-300"
-                                            width="30"
-                                            height="30"
-                                        >
+                                        <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/about-page/li_move-up-right.svg'); ?>"
+                                            alt="" class="group-hover:scale-110 transition-all duration-300" width="30"
+                                            height="30">
                                     </h5>
 
                                     <p class="mt-3 text-white sm:text-sm text-xs">

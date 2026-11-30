@@ -1,42 +1,42 @@
-<section class="overflow-hidden py-5 bg-[#f5f5f5]">
-    <div class="mx-auto w-full container px-4">
-        <div class="brand-slider">
-            <?php
-            $brands_query = new WP_Query([
-                'post_type'      => 'brands', // your CPT slug
-                'posts_per_page' => -1,
-                'post_status'    => 'publish',
-                'orderby'        => 'menu_order',
-                'order'          => 'ASC',
-            ]);
-
-            if ($brands_query->have_posts()):
-                while ($brands_query->have_posts()): $brands_query->the_post();
-                    $image_id  = get_post_thumbnail_id(get_the_ID());
-                    $image_url = $image_id
-                        ? wp_get_attachment_image_url($image_id, 'medium')
-                        : '';
-                    ?>
-            <div class="px-2.5">
-                <div class="flex h-[66px] items-center justify-center">
-                    <?php if ($image_url): ?>
-
-                    <img src="<?php echo esc_url($image_url); ?>" alt="<?php echo esc_attr(get_the_title()); ?>"
-                        class="block max-h-[44px] w-full max-w-[150px] object-contain" loading="lazy" decoding="async">
-
-                    <?php else: ?>
-
-                    <?php the_title(); ?>
-
-                    <?php endif; ?>
-                </div>
-            </div>
-            <?php endwhile;
-                wp_reset_postdata();
-            else: ?>
-            <p class="text-center text-sm text-gray-500">No brands found.</p>
-            <?php endif; ?>
-
+<section class='pb-12 md:px-4 px-4'>
+    <div class='hale_container md:p-8 p-8'>
+        <h2 class='h2'>
+            Custom Cards & Decks UK — Printed for Brands & Sellers
+        </h2>
+        <p class='sm:text-lg text-sm font-normal text-txt_Clr text-center md:w-4/6 mx-auto'>
+            Whether you're selling playing cards on amazon, Etsy, tarot decks on Shopify, or flash card sets wholesale,
+            we print these cards, boxes and compelete decks for you. Custom tuck boxes, rigid presentation cases, and
+            printed card sleeves, all printed to your exact size and finish with direct factory prices.. Sync your
+            packaging with your store in a few clicks.
+        </p>
+        <div class='flex flex-wrap sm:gap-7 gap-5 justify-center mt-8'>
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/images/brands/6.svg" alt='brand5' width={200}
+                height={101}
+                class='object-contain object-center scale-90 hover:scale-105 transition-all ease-in-out duration-300' />
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/images/brands/7.svg" alt='brand5' width={200}
+                height={101}
+                class='object-contain object-center scale-90 hover:scale-105 transition-all ease-in-out duration-300' />
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/images/brands/8.svg" alt='brand5' width={200}
+                height={101}
+                class='object-contain object-center scale-90 hover:scale-105 transition-all ease-in-out duration-300' />
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/images/brands/9.svg" alt='brand5' width={200}
+                height={101}
+                class='object-contain object-center scale-90 hover:scale-105 transition-all ease-in-out duration-300' />
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/images/brands/10.svg" alt='brand5' width={200}
+                height={101}
+                class='object-contain object-center scale-90 hover:scale-105 transition-all ease-in-out duration-300' />
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/images/brands/11.svg" alt='brand5' width={200}
+                height={101}
+                class='object-contain object-center scale-90 hover:scale-105 transition-all ease-in-out duration-300' />
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/images/brands/12.svg" alt='brand5' width={200}
+                height={101}
+                class='object-contain object-center scale-90 hover:scale-105 transition-all ease-in-out duration-300' />
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/images/brands/13.svg" alt='brand5' width={200}
+                height={101}
+                class='object-contain object-center scale-90 hover:scale-105 transition-all ease-in-out duration-300' />
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/images/brands/14.svg" alt='brand5' width={200}
+                height={101}
+                class='object-contain object-center scale-90 hover:scale-105 transition-all ease-in-out duration-300' />
         </div>
     </div>
 </section>
