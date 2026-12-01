@@ -82,10 +82,11 @@ $circular_slides = [
                 </div>
 
                 <!-- Learn More Button -->
-                <a id="circularLearnMore" href="<?php echo esc_url($circular_slides[0]['link']); ?>"
+                <a id="circularLearnMore" href="/get-quote-now"
                     class="btn_secondry flex items-center gap-2 sm:mt-12 mt-6 w-fit">
 
-                    Learn more
+                    
+                    Get a quote 
 
                     <span class="flex h-7 w-7 items-center justify-center rounded-full bg-[#00baff]">
 
