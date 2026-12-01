@@ -9,7 +9,7 @@ $circular_slides = [
             "Better packaging choices don't have to cost the earth. We offer materials chosen with the environment in mind, including recyclable paperboard and corrugated cardboard, so you can go greener without losing strength or good looks.",
             "We want to help UK businesses cut down on packaging waste. That means the right amount of material, in the right size, doing its job properly.",
         ],
-        'link' => '#'
+        'link' => '/get-quote-now'
     ],
     [
         'title' => 'Made-to-Order Boxes for Your Brand',
@@ -18,7 +18,7 @@ $circular_slides = [
             "We make custom boxes for UK businesses, from small start-ups to large brands. Every order is built around your brand, your product, and your budget.",
             "That could be an e-commerce mailer, a shipping box, or a premium retail box. Whatever it is, it should protect what's inside and help your brand get noticed. We use good materials and practical designs, so the box works as well as it looks.",
         ],
-        'link' => '#'
+        'link' => '/get-quote-now'
     ],
     [
         'title' => 'Recyclable Packaging for Every Industry',
@@ -27,7 +27,7 @@ $circular_slides = [
             "We supply eco-friendly & recyclable packaging for many different industries, including product packaging, retail boxes, flexible packaging, and e-commerce mailers.",
             "Whether you sell cosmetics, food, gifts, electronics, or everyday goods, we tailor your order to what you need. We'll work with you from the first design idea to final production, so the result suits your brand and your budget.",
         ],
-        'link' => '#'
+        'link' => '/get-quote-now'
     ],
     [
         'title' => 'Forestry and Renewable Paper Fibre',
@@ -37,7 +37,7 @@ $circular_slides = [
             "Well-managed forestry matters because it keeps that supply going for the long term. It also protects wildlife habitats and supports the communities that depend on forests. That's one reason we favour paper-based packaging where it suits the product.",
             "If responsible sourcing matters to you, ask us about your options, and we'll talk you through them."
         ],
-        'link' => '#'
+       'link' => '/get-quote-now'
     ],
 ];
 
