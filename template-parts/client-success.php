@@ -62,7 +62,7 @@ $client_stories = [
                 </p>
             </div>
 
-            <a href="<?php echo esc_url(home_url('/client-stories/')); ?>"
+            <a href="<?php echo esc_url(home_url('/customer-stories')); ?>"
                 class="mt-5 inline-block rounded bg-[#5bc7d2] px-4 py-1.5 text-sm font-semibold text-[#102638] transition hover:bg-white">
                 Explore More
             </a>

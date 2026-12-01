@@ -1,5 +1,5 @@
 <?php
-/** Template Name: About */
+/** Template Name: Customer Stories */
 get_header();
 ?>
 <?php 
@@ -21,7 +21,7 @@ $testimonials = new WP_Query([
 
             <div>
                 <span class="text-secondary uppercase tracking-[4px] text-sm font-semibold">
-                    Loved by 500+ brands worldwide
+                    Loved by 50000+ brands worldwide
                 </span>
 
                 <h2 class="text-4xl font-bold text-coff_black mt-2">
@@ -29,10 +29,7 @@ $testimonials = new WP_Query([
                 </h2>
             </div>
 
-            <a href="#"
-                class="border border-secondary text-secondary hover:bg-secondary hover:text-white transition-all duration-300 rounded-full px-7 py-3 font-medium">
-                View All Stories
-            </a>
+           
 
         </div>
 

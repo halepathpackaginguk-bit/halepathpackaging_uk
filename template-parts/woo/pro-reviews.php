@@ -25,7 +25,7 @@ $testimonials = new WP_Query([
                 </h2>
             </div>
 
-            <a href="#"
+            <a href="<?php echo esc_url(home_url('/customer-stories')); ?>"
                 class="border border-secondary text-secondary hover:bg-secondary hover:text-white transition-all duration-300 rounded-full px-7 py-3 font-medium">
                 View All Stories
             </a>
