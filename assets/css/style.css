@@ -1353,9 +1353,6 @@
   .border-green-200 {
     border-color: var(--color-green-200);
   }
-  .border-primary {
-    border-color: var(--primary);
-  }
   .border-primary\/20 {
     border-color: var(--primary);
     @supports (color: color-mix(in lab, red, red)) {
@@ -3929,7 +3926,7 @@
     margin-left: calc(var(--spacing) * 0);
   }
 }
-.count_box h3 {
+.count_box .title {
   margin-top: calc(var(--spacing) * 3);
   margin-bottom: calc(var(--spacing) * 0);
   text-align: center;
@@ -4003,7 +4000,7 @@
     margin-left: calc(var(--spacing) * 0);
   }
 }
-.step h4 {
+.step h3 {
   margin-bottom: calc(var(--spacing) * 2);
   text-align: center;
   font-size: var(--text-xl);
@@ -4150,7 +4147,7 @@
     padding: calc(var(--spacing) * 3);
   }
 }
-.service_inner .content h5 {
+.service_inner .content h3 {
   display: flex;
   cursor: pointer;
   justify-content: space-between;

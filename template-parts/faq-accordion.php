@@ -89,9 +89,9 @@ $uid = wp_unique_id('faq-');
                                     class="faq-dot flex h-[18px] w-[18px] shrink-0 rounded-full <?php echo $index === 0 ? 'bg-gray-400' : 'bg-gray-300'; ?>"></span>
 
                                 <!-- Question -->
-                                <span class="faq-question flex-1 text-base leading-5 text-[#171717]">
+                                <h3 class="faq-question flex-1 text-base leading-5 text-[#171717]">
                                     <?php echo esc_html($faq['question']); ?>
-                                </span>
+                                </h3>
 
                                 <!-- Arrow -->
                                 <svg class="faq-arrow h-5 w-5 shrink-0 text-primary transition-transform duration-200"

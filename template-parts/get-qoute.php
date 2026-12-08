@@ -39,9 +39,9 @@ $steps = [
                     </span>
 
                     <div>
-                        <h4 class="">
+                        <h3 class="">
                             <?php echo esc_html($step['title']); ?>
-                        </h4>
+                        </h3>
                         <p class="text-sm font-light text-white">
                             <?php echo esc_html($step['description']); ?>
                         </p>

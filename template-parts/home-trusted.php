@@ -18,27 +18,27 @@
         <div class="md:w-1/2 w-full flex md:flex-row flex-col sm:gap-7 gap-3 justify-between">
             <div class="count_box">
                 <span></span>
-                <h3>
+                <p class="title">
                     35+
-                </h3>
+                </p>
                 <p>
                     Years of Experience
                 </p>
             </div>
             <div class="count_box">
                 <span></span>
-                <h3>
+                <p class="title">
                     500,000+
-                </h3>
+                </p>
                 <p>
                     Projects Delivered
                 </p>
             </div>
             <div class="count_box">
                 <span></span>
-                <h3>
+                <p class="title">
                     50,000+
-                </h3>
+                </p>
                 <p>
                     Active Brand Partners
                 </p>

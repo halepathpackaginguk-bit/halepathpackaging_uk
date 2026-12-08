@@ -22,10 +22,10 @@ $packaging_content = [
 <section class="pt-[60px] bg-[#F5F5F5]">
     <div class="hale_container flex flex-col justify-center items-center">
 
-        <h6 class="text-[#1C2E42] font-semibold flex gap-2 items-center">
+        <p class="text-[#1C2E42] font-semibold flex gap-2 items-center">
             Sustainable Products & Services
-            <div class="sub_title_line"></div>
-        </h6>
+            <span class="sub_title_line"></span>
+        </p>
 
         <h2 class="h2">
             Eco-Smart Packaging That Builds Stronger Brands and a Greener Future.
@@ -47,13 +47,13 @@ $packaging_content = [
                             <div class="service_inner">
                                 <div class="content">
 
-                                    <h5 class="group">
+                                    <h3 class="group">
                                         <?php echo esc_html($item['title']); ?>
 
                                         <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/about-page/li_move-up-right.svg'); ?>"
                                             alt="" class="group-hover:scale-110 transition-all duration-300" width="30"
                                             height="30">
-                                    </h5>
+                                    </h3>
 
                                     <p class="mt-3 text-white sm:text-sm text-xs">
                                         <?php echo esc_html($item['description']); ?>

@@ -22,9 +22,9 @@
                          class="avail-faq-content max-h-[450px] overflow-hidden transition-all duration-200 border-t border-white">
                         <div class="md:px-8 px-4 md:py-5.5 py-3 grid md:grid-cols-2 grid-cols-1 gap-5">
                             <div>
-                                <h4 class="text-base font-normal text-white mb-3">
+                                <p class="text-base font-normal text-white mb-3">
                                     England
-                                </h4>
+                                </p>
                                 <p class="text-sm font-normal text-white">
                                     Greater London, Manchester, Birmingham, Liverpool, Leeds, Sheffield, Bristol,
                                     Newcastle, Nottingham, Leicester, Southampton, Oxford, Cambridge and surrounding
@@ -33,9 +33,9 @@
                             </div>
 
                             <div>
-                                <h4 class="text-base font-normal text-white mb-3">
+                                <p class="text-base font-normal text-white mb-3">
                                     Scotland
-                                </h4>
+                                </p>
                                 <p class="text-sm font-normal text-white">
                                     Edinburgh, Glasgow, Aberdeen, Dundee, Inverness, Perth, Stirling and surrounding
                                     areas.
@@ -43,18 +43,18 @@
                             </div>
 
                             <div>
-                                <h4 class="text-base font-normal text-white mb-3">
+                                <p class="text-base font-normal text-white mb-3">
                                     Wales
-                                </h4>
+                                </p>
                                 <p class="text-sm font-normal text-white">
                                     Cardiff, Swansea, Newport, Wrexham, Bangor and surrounding areas.
                                 </p>
                             </div>
 
                             <div>
-                                <h4 class="text-base font-normal text-white mb-3">
+                                <p class="text-base font-normal text-white mb-3">
                                     Northern Ireland
-                                </h4>
+                                </p>
                                 <p class="text-sm font-normal text-white">
                                     Belfast, Derry/Londonderry, Lisburn, Newry, Armagh and surrounding areas.
                                 </p>
@@ -78,9 +78,9 @@
                         class="avail-faq-content max-h-0 overflow-hidden transition-all duration-200 border-t-0 border-white ">
                         <div class="md:px-8 px-4 md:py-5.5 py-3 grid md:grid-cols-2 grid-cols-1 gap-5">
                             <div>
-                                <h4 class="text-base font-normal text-white mb-3">
+                                <p class="text-base font-normal text-white mb-3">
                                     Europe
-                                </h4>
+                                </p>
                                 <p class="text-sm font-normal text-white">
                                     France, Germany, Spain, Italy, Netherlands, Belgium, Ireland, Switzerland, Sweden,
                                     Norway, Denmark and more.
@@ -88,18 +88,18 @@
                             </div>
 
                             <div>
-                                <h4 class="text-base font-normal text-white mb-3">
+                                <p class="text-base font-normal text-white mb-3">
                                     North America
-                                </h4>
+                                </p>
                                 <p class="text-sm font-normal text-white">
                                     Canada, Mexico, Jamaica, Bahamas, Costa Rica and more.
                                 </p>
                             </div>
 
                             <div>
-                                <h4 class="text-base font-normal text-white mb-3">
+                                <p class="text-base font-normal text-white mb-3">
                                     Asia-Pacific
-                                </h4>
+                                </p>
                                 <p class="text-sm font-normal text-white">
                                     Australia, New Zealand, Singapore, Japan, South Korea, India, Malaysia, Thailand and
                                     more.
@@ -107,9 +107,9 @@
                             </div>
 
                             <div>
-                                <h4 class="text-base font-normal text-white mb-3">
+                                <p class="text-base font-normal text-white mb-3">
                                     Middle East & Africa
-                                </h4>
+                                </p>
                                 <p class="text-sm font-normal text-white">
                                     United Arab Emirates, Saudi Arabia, Qatar, South Africa, Kenya, Nigeria and more.
                                 </p>

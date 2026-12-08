@@ -29,10 +29,10 @@ $images = [
 
             <!-- Right Content -->
             <div class="py-1">
-                <h6 class="sub_title">
+                <p class="sub_title flex">
                     Premium Custom Boxes
-                    <div class="sub_title_line"></div>
-                </h6>
+                    <span class="sub_title_line"></span>
+                </p>
                 <!-- Heading -->
                 <h2 class="h2 md:!text-left text-center">
                     Trusted Custom Packaging UK Manufacturers

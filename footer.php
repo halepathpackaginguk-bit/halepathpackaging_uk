@@ -21,10 +21,10 @@
     <div class="hale_container grid lg:grid-cols-5 md:grid-cols-2 grid-cols-1 justify-between 2xl:gap-5 md:gap-4 gap-5">
         <!-- Company -->
         <div>
-            <h6 class="footer_title">
+            <p class="footer_title">
                 Company
                 <span class=""></span>
-            </h6>
+            </p>
             <?php
             wp_nav_menu(array(
                 'theme_location' => 'company',
@@ -38,10 +38,10 @@
         </div>
         <!-- Products Packaging -->
         <div>
-            <h6 class="footer_title">
+            <p class="footer_title">
                 Innovation
                 <span class=""></span>
-            </h6>
+            </p>
             <?php
             wp_nav_menu(array(
                 'theme_location' => 'innovation',
@@ -55,10 +55,10 @@
         </div>
         <!-- Packaging Style -->
         <div>
-            <h6 class="footer_title">
+            <p class="footer_title">
                 Packaging Products
                 <span class=""></span>
-            </h6>
+            </p>
             <?php
             wp_nav_menu(array(
                 'theme_location' => 'packaging',
@@ -72,10 +72,10 @@
         </div>
         <!-- Inspiration -->
         <div>
-            <h6 class="footer_title">
+            <p class="footer_title">
                 Services
                 <span class=""></span>
-            </h6>
+            </p>
             <?php
             wp_nav_menu(array(
                 'theme_location' => 'services',
@@ -89,10 +89,10 @@
         </div>
         <!-- Contact -->
         <div>
-            <h6 class="footer_title">
+            <p class="footer_title">
                 Connect With Us
                 <span class=""></span>
-            </h6>
+            </p>
             <ul class="flex flex-col gap-2.5">
                 <li>
                     <strong>Address 1:</strong> Unit 32A, 229 Birmingham Road Bromsgrove B61 0DD
@@ -111,7 +111,7 @@
     <!-- Reviews & Partners -->
     <div class="hale_container flex md:flex-row flex-col md:items-center justify-between 2xl:gap-7 md:gap-4 gap-7 mt-7">
         <div>
-            <h6 class="text-base font-semibold text-title_Clr mb-6">Where We’re Trusted</h6>
+            <p class="text-base font-semibold text-title_Clr mb-6">Where We’re Trusted</p>
             <div class="flex flex-wrap sm:flex-nowrap sm:gap-5 gap-2 items-center">
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/images/google-reviws.png"
                     alt="google-reviws" class="md:w-full w-1/3" loading="lazy" decoding="async">
@@ -124,7 +124,7 @@
             </div>
         </div>
         <div>
-            <h6 class="text-base font-semibold text-title_Clr mb-6">Our Logistics Partners</h6>
+            <p class="text-base font-semibold text-title_Clr mb-6">Our Logistics Partners</p>
             <div class="flex justify-end items-end">
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/images/fedex.png" alt="fedex"
                     loading="lazy" decoding="async">

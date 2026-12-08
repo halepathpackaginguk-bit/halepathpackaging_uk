@@ -70,11 +70,11 @@ $testimonials = new WP_Query([
                     </ul>
 
 
-                    <h3 class="text-lg font-semibold text-coff_black mb-3 group-hover:text-secondary transition">
+                    <p class="text-lg font-semibold text-coff_black mb-3 group-hover:text-secondary transition">
 
                         <?php the_title()?>
 
-                    </h3>
+                    </p>
 
                     <p class="text-gray-600 leading-7 mb-6">
 
