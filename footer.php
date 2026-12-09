@@ -98,7 +98,8 @@
                     <strong>Address 1:</strong> Unit 32A, 229 Birmingham Road Bromsgrove B61 0DD
                 </li>
                 <li>
-                    <strong>Address 2:</strong> Unit C4 113 Euro Space Business Park Kings Road Tyseley Birmingham B11 2AL
+                    <strong>Address 2:</strong> Unit C4 113 Euro Space Business Park Kings Road Tyseley Birmingham B11
+                    2AL
                 </li>
                 <li><a href="tel:+4401213186768" class="footer_link">
                         +44 01213186768</a></li>
@@ -241,93 +242,97 @@
 </div>
 <?php wp_footer(); ?>
 <script>
-    document.addEventListener("DOMContentLoaded", function () {
-        const popup = document.getElementById('quotePopup');
-        const closeBtn = document.getElementById('closeQuote_Popup');
-        const openBtn = document.getElementById('openQuotePopup');
-        const popupWidth = 850;
-        // OPEN POPUP
-        openBtn?.addEventListener('click', () => {
-            popup?.classList.remove('translate-x-full', 'opacity-0', 'pointer-events-none');
-            popup?.classList.add('translate-x-0', 'opacity-100');
+document.addEventListener("DOMContentLoaded", function() {
+    const popup = document.getElementById('quotePopup');
+    const closeBtn = document.getElementById('closeQuote_Popup');
+    const openBtn = document.getElementById('openQuotePopup');
+    const popupWidth = 850;
+    // OPEN POPUP
+    openBtn?.addEventListener('click', () => {
+        popup?.classList.remove('translate-x-full', 'opacity-0', 'pointer-events-none');
+        popup?.classList.add('translate-x-0', 'opacity-100');
 
-            // Move button left
-            openBtn.style.right = popupWidth + "px";
-        });
-
-        // CLOSE POPUP (icon click)
-        closeBtn?.addEventListener('click', closePopup);
-
-        // CLOSE when clicking outside
-        popup?.addEventListener('click', (e) => {
-            if (e.target === popup) {
-                closePopup();
-            }
-        });
-
-        // CLOSE with ESC key
-        document.addEventListener('keydown', (e) => {
-            if (e.key === "Escape") {
-                closePopup();
-            }
-        });
-
-        function closePopup() {
-            popup?.classList.add('translate-x-full', 'opacity-0', 'pointer-events-none');
-            popup?.classList.remove('translate-x-0', 'opacity-100');
-
-            // Move button back to original position
-            openBtn.style.right = "20px";
-        }
-
+        // Move button left
+        openBtn.style.right = popupWidth + "px";
     });
+
+    // CLOSE POPUP (icon click)
+    closeBtn?.addEventListener('click', closePopup);
+
+    // CLOSE when clicking outside
+    popup?.addEventListener('click', (e) => {
+        if (e.target === popup) {
+            closePopup();
+        }
+    });
+
+    // CLOSE with ESC key
+    document.addEventListener('keydown', (e) => {
+        if (e.key === "Escape") {
+            closePopup();
+        }
+    });
+
+    function closePopup() {
+        popup?.classList.add('translate-x-full', 'opacity-0', 'pointer-events-none');
+        popup?.classList.remove('translate-x-0', 'opacity-100');
+
+        // Move button back to original position
+        openBtn.style.right = "20px";
+    }
+
+});
 </script>
 
 <script>
-    document.addEventListener("DOMContentLoaded", function () {
-        const waBox = document.getElementById('waChatBox');
-        const waBtn = document.getElementById('waChatBtn');
-        const waBadge = waBtn?.querySelector('.wa-badge');
+document.addEventListener("DOMContentLoaded", function() {
+    const waBox = document.getElementById('waChatBox');
+    const waBtn = document.getElementById('waChatBtn');
+    const waBadge = waBtn?.querySelector('.wa-badge');
 
-        waBtn?.addEventListener('click', () => {
-            waBox?.classList.toggle('hidden');
-            waBadge?.classList.add('hidden');
-        });
-
-        document.addEventListener('click', (e) => {
-            const widget = document.getElementById('waChatWidget');
-            if (widget && !widget.contains(e.target)) {
-                waBox?.classList.add('hidden');
-                waBadge?.classList.remove('hidden');
-            }
-        });
+    waBtn?.addEventListener('click', () => {
+        waBox?.classList.toggle('hidden');
+        waBadge?.classList.add('hidden');
     });
+
+    document.addEventListener('click', (e) => {
+        const widget = document.getElementById('waChatWidget');
+        if (widget && !widget.contains(e.target)) {
+            waBox?.classList.add('hidden');
+            waBadge?.classList.remove('hidden');
+        }
+    });
+});
 </script>
 
 <!--Start of Tawk.to Script (deferred until first interaction to keep it out of the critical path)-->
 <script type="text/javascript">
-    (function () {
-        var loaded = false;
-        function loadTawk() {
-            if (loaded) return;
-            loaded = true;
-            window.Tawk_API = window.Tawk_API || {};
-            window.Tawk_LoadStart = new Date();
-            var s1 = document.createElement('script');
-            var s0 = document.getElementsByTagName('script')[0];
-            s1.async = true;
-            s1.src = 'https://embed.tawk.to/6158671cd326717cb68465b2/1fh0l5idi';
-            s1.charset = 'UTF-8';
-            s1.setAttribute('crossorigin', '*');
-            s0.parentNode.insertBefore(s1, s0);
-        }
-        ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'].forEach(function (evt) {
-            window.addEventListener(evt, loadTawk, { once: true, passive: true });
+(function() {
+    var loaded = false;
+
+    function loadTawk() {
+        if (loaded) return;
+        loaded = true;
+        window.Tawk_API = window.Tawk_API || {};
+        window.Tawk_LoadStart = new Date();
+        var s1 = document.createElement('script');
+        var s0 = document.getElementsByTagName('script')[0];
+        s1.async = true;
+        s1.src = 'https://embed.tawk.to/6158671cd326717cb68465b2/1fh0l5idi';
+        s1.charset = 'UTF-8';
+        s1.setAttribute('crossorigin', '*');
+        s0.parentNode.insertBefore(s1, s0);
+    }
+    ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'].forEach(function(evt) {
+        window.addEventListener(evt, loadTawk, {
+            once: true,
+            passive: true
         });
-        window.addEventListener('load', function () {
-            setTimeout(loadTawk, 3500);
-        });
-    })();
+    });
+    window.addEventListener('load', function() {
+        setTimeout(loadTawk, 3500);
+    });
+})();
 </script>
 <!--End of Tawk.to Script-->
 
