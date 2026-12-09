@@ -61,7 +61,7 @@ $btn_link = $corrug['aboutlink'] ?? '';
             'direction' => 'ltr'
         ]
     ); ?>
-    <a href="<?php echo home_url('/'); ?>"
+    <a href="<?php echo home_url('/custom-game-cards/'); ?>"
         class="btn_secondry flex items-center gap-2 sm:mt-12 mt-6 w-fit mx-auto">
         See All Custom Game Cards
     </a>
