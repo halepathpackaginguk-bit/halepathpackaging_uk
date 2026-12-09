@@ -1,3 +1,9 @@
+
+<?php
+$custom_game_cards = get_field('custom_game_cards');
+$btn_link = $corrug['aboutlink'] ?? '';
+?>
+
 <section class='pb-12 md:px-4 px-4'>
     <div class='hale_container md:p-8 p-8'>
         <h2 class='h2'>
@@ -39,4 +45,24 @@
                 class='object-contain object-center scale-90 hover:scale-105 transition-all ease-in-out duration-300' />
         </div>
     </div>
+</section>
+
+
+
+
+<section class="pb-12">
+    <?php
+    get_template_part(
+        'template-parts/product-slider',
+        null,
+        [
+            'products' => $custom_game_cards,
+            'slidesToShow' => 4,
+            'direction' => 'ltr'
+        ]
+    ); ?>
+    <a href="<?php echo home_url('/'); ?>"
+        class="btn_secondry flex items-center gap-2 sm:mt-12 mt-6 w-fit mx-auto">
+        See All Custom Game Cards
+    </a>
 </section>
