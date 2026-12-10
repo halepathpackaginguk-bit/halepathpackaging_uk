@@ -215,10 +215,13 @@ elseif (is_product_category()) {
                     <?php
                     $hale_base_price   = halepath_get_product_base_price();
                     $hale_unit_price   = wc_format_decimal($hale_base_price, wc_get_price_decimals());
+                    $hale_old_price    = '0.10';
                     ?>
                     <p id="price-display" data-price="<?php echo esc_attr($hale_base_price); ?>"
                         style="margin-top:20px; font-size:16px;">
-                        <strong>Price:</strong> £<?php echo esc_html($hale_unit_price); ?> per unit
+                        <strong>Price:</strong>
+                        <del class="line-through text-gray-500 mr-1" aria-label="Old price">£<?php echo esc_html($hale_old_price); ?></del>
+                        <span class="font-semibold">£<?php echo esc_html($hale_unit_price); ?></span> per unit
                     </p>
                     </div>
                     <!-- Submit Button -->
