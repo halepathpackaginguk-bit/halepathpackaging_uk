@@ -11,7 +11,7 @@
     <div class="hale_container grid md:grid-cols-4 grid-cols-1 gap-5">
         <div class="bg-[#f5f5f5] rounded-2xl md:py-12 px-6 p-5 text-center">
             <img src="<?php echo get_template_directory_uri(); ?>/assets/images/box.svg" class="mx-auto mb-2" />
-            <h3 class="text-lg font-semibold text-title_Clr text-center mb-2">Customize your packaging</h3>
+            <p class="text-lg font-semibold text-title_Clr text-center mb-2">Customize your packaging</p>
             <p class="text-base font-normal text-title_Clr/80 text-center">
                 Choose from our vast selection of packaging solutions and customize it with our wide range of options to
                 create your dream packaging.

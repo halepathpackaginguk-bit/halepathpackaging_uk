@@ -268,7 +268,7 @@ get_header();
 
                 <!-- Related Products -->
                 <div class="bg-white rounded-2xl p-6 shadow-lg border border-gray-100 mb-8">
-                    <h3 class="text-xl font-bold text-gray-900 mb-4">Related Products</h3>
+                    <p class="text-xl font-bold text-gray-900 mb-4">Related Products</p>
                     <?php
                     $related_products = wc_get_products(array(
                         'limit' => 4,

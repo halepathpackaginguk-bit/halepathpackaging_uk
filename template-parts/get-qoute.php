@@ -39,9 +39,9 @@ $steps = [
                     </span>
 
                     <div>
-                        <h3 class="">
+                        <p class="title">
                             <?php echo esc_html($step['title']); ?>
-                        </h3>
+                        </p>
                         <p class="text-sm font-light text-white">
                             <?php echo esc_html($step['description']); ?>
                         </p>
@@ -51,13 +51,13 @@ $steps = [
             </div>
         </div>
         <div class="md:w-1/2 w-full">
-            <h4 class="text-xl font-semibold text-white mb-4 flex items-center gap-3 sm:justify-start justify-center">
+            <p class="text-xl font-semibold text-white mb-4 flex items-center gap-3 sm:justify-start justify-center">
                 <span> Stronger Protection. </span>
                 <span class="block border-b-2 border-white max-w-[61px] w-full"></span>
-            </h4>
-            <h2 class="md:text-4xl text-2xl font-bold text-white mb-8 sm:text-left text-center">
+            </p>
+            <p class="md:text-4xl text-2xl font-bold text-white mb-8 sm:text-left text-center">
                 Smarter Branding. Guaranteed Impact.
-            </h2>
+            </p>
             <form id="contact-form"
                 class="grid w-full gap-4 items-center mt-5 bg-white/5 backdrop-blur-[10px] md:p-8 p-6 rounded-[19px]">
                 <div class="w-full flex md:flex-row flex-col gap-4">

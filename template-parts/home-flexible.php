@@ -6,9 +6,9 @@ $flexible_products = get_field('flexible_packaging');
     <div class="hale_container flex flex-col justify-center items-center">
 
 
-        <h2 class="mb-3 text-2xl font-bold leading-tight text-title_Clr sm:text-3xl">
+        <h3 class="mb-3 text-2xl font-bold leading-tight text-title_Clr sm:text-3xl">
             Flexible Packaging &amp; Custom Mylar Bags
-        </h2>
+        </h3>
 
         <p class="text-sm leading-6 text-txt_Clr md:text-base">
             Give your brand the exemplary presentation it deserves. From custom boxes to vibrant mylar bags, we

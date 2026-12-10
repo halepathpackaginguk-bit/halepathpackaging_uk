@@ -1,8 +1,8 @@
 <?php get_template_part('template-parts/woo/product-brand_slider'); ?>
 <section class="mt-20 max-w-[2200px] mx-auto px-3 lg:px-0">
-    <h2 class="text-2xl text-center mb-8 sm:text-3xl md:text-5xl font-bold">
+    <p class="text-2xl text-center mb-8 sm:text-3xl md:text-5xl font-bold">
         <?php the_title(); ?> Gallery
-    </h2>
+    </p>
 
     <?php
     $product_gallery = get_field('product_gallery');

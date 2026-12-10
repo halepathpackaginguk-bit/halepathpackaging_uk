@@ -20,9 +20,9 @@ $testimonials = new WP_Query([
                     Loved by 500+ brands worldwide
                 </span>
 
-                <h2 class="text-4xl font-bold text-coff_black mt-2">
+                <p class="text-4xl font-bold text-coff_black mt-2">
                     Customer Stories
-                </h2>
+                </p>
             </div>
 
             <a href="<?php echo esc_url(home_url('/customer-stories')); ?>"

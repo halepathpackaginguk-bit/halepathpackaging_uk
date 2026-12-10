@@ -65,19 +65,18 @@ if (!empty($categories) && is_array($categories)):
                                     class="relative block h-[125px] overflow-hidden bg-secondary/10 sm:h-[220px] lg:h-[250px]"
                                     aria-label="<?php echo esc_attr($category_title); ?>">
                                     <img src="<?php echo esc_url($category_image); ?>"
-                                        alt="<?php echo esc_attr($category_title); ?>"
-                                        loading="lazy"
+                                        alt="<?php echo esc_attr($category_title); ?>" loading="lazy"
                                         class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
                                 </a>
                                 <!-- Product Details -->
                                 <div class="p-3 sm:p-4">
                                     <div class="text-sm text-amber-300">★★★★★ <span class="text-txt_Clr">4.8 (150)</span></div>
                                     <!-- Title -->
-                                    <h3 class="my-1 text-base font-bold leading-snug text-title_Clr sm:text-lg">
+                                    <p class="my-1 text-base font-bold leading-snug text-title_Clr sm:text-lg">
                                         <a href="<?php echo esc_url($category_url); ?>" class="transition hover:text-primary">
                                             <?php echo esc_html($category_title); ?>
                                         </a>
-                                    </h3>
+                                    </p>
                                 </div>
                             </article>
                         </div>

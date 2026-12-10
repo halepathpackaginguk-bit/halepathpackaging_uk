@@ -44,9 +44,9 @@
                     <p class="text-base font-semibold text-title_Clr/80 mb-2">
                         <?php echo esc_html($code); ?>
                     </p>
-                    <h3 class="text-lg leading-none font-semibold text-title_Clr">
-                        <h3><?php the_title(); ?></h3>
-                    </h3>
+                    <p class="text-lg leading-none font-semibold text-title_Clr">
+                        <p><?php the_title(); ?></p>
+                    </p>
                 </div>
             </div>
 

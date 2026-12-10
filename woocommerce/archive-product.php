@@ -172,7 +172,7 @@ if (have_rows('categories_videos', 'product_cat_' . $term_id)): ?>
 
 <section class="mt-20 hale_container">
     <div>
-        <h2 class="font-extrabold text-4xl text-center">Explore <?php echo esc_html($category->name); ?></h2>
+        <p class="font-extrabold text-4xl text-center">Explore <?php echo esc_html($category->name); ?></p>
     </div>
     <?php
   /**

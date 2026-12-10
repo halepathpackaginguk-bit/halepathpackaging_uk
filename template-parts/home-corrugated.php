@@ -9,9 +9,9 @@ $btn_link = $corrug['aboutlink'] ?? '';
 
 <section class="pt-12">
     <div class="container mx-auto mb-7 text-center">
-        <h2 class="h2">
+        <h3 class="h2">
             Get Our Custom Corrugated Packaging UK
-        </h2>
+        </h3>
         <p class="mt-2 text-sm leading-6 text-txt_Clr md:text-base">If you want to enhance brand value and deliver
             premium packaging, our custom corrugated packaging are tailored with durable materials, luxury printing, and
             reliable finishing.</p>

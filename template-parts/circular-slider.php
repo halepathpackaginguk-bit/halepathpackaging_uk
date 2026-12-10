@@ -51,7 +51,7 @@ $circular_slides = [
         <div class="mb-5">
 
             <h2 class="text-2xl font-bold leading-tight text-title_Clr sm:text-3xl">
-                Packaging Made to Be Recycled and Used Again
+                Custom Packaging Made to Be Recycled and Used Again
             </h2>
 
             <p class="mt-2 text-sm leading-6 text-txt_Clr md:text-base">

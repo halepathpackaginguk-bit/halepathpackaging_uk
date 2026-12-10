@@ -47,9 +47,9 @@ $images = [
                     order to size, so your packaging design fits your product perfectly. From small businesses to large
                     wholesale orders, we offer flexible options to suit every budget.
                 </p>
-                <h3 class="text-base font-semibold text-title_Clr mb-3">
+                <p class="text-base font-semibold text-title_Clr mb-3">
                     What We Offer
-                </h3>
+                </p>
                 <!-- Features -->
                 <ul class="mb-6 space-y-2">
                     <li class="flex items-start gap-2.5 text-sm font-semibold leading-5">

@@ -8,9 +8,9 @@ $material_tabs = get_field('material_tabs') ?: [];
 
         <!-- Section Heading -->
         <div class="mx-auto mb-7 max-w-4xl text-center">
-            <h2 class="h2">
+            <h3 class="h2">
                Explore Our Range of Custom Corrugated Packaging Solutions for Different Business Needs
-            </h2>
+            </h3>
 
             <p class="sm:text-lg text-sm font-normal text-txt_Clr text-center md:w-5/6 mx-auto">
                 Choose from a range of coatings, board types, print options, and finishes for your insert boxes, so the inside looks as good as the outside.
@@ -132,11 +132,11 @@ $material_tabs = get_field('material_tabs') ?: [];
                             <span class="text-[11px] font-bold uppercase tracking-wide text-[#00c3ff]">
                                 <?php echo esc_html($card['category_name']); ?>
                             </span>
-                            <h3 class="mt-2 text-xl font-bold leading-tight sm:text-[22px]">
+                            <p class="mt-2 text-xl font-bold leading-tight sm:text-[22px]">
                                 <a href="<?php echo esc_url($card['product_link']); ?>" class="hover:underline">
                                     <?php echo esc_html($card['title']); ?>
                                 </a>
-                            </h3>
+                            </p>
                             <a href="<?php echo esc_url($card['product_link']); ?>"
                                 class="mt-3 flex h-8 w-8 items-center justify-center rounded-full bg-[#00baff] transition-all hover:bg-white hover:text-[#06245f]"
                                 aria-label="<?php echo esc_attr('View ' . $card['title']); ?>">

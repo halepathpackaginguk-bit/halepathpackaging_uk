@@ -57,9 +57,9 @@ $client_stories = [
                     are built to protect products, boost shelf appeal, and drive real results.
                 </p>
 
-                <p>
-                    Your success is our priority - and our packaging proves it.
-                </p>
+                <h3>
+                   Your Success Is Our Priority - And Our Custom Packaging Proves It.
+                </h3>
             </div>
 
             <a href="<?php echo esc_url(home_url('/customer-stories')); ?>"

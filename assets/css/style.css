@@ -4000,7 +4000,7 @@
     margin-left: calc(var(--spacing) * 0);
   }
 }
-.step h3 {
+.step .title {
   margin-bottom: calc(var(--spacing) * 2);
   text-align: center;
   font-size: var(--text-xl);
@@ -4177,7 +4177,7 @@
   --tw-font-weight: var(--font-weight-semibold);
   font-weight: var(--font-weight-semibold);
 }
-.slider-full h2 {
+.slider-full .title {
   position: relative;
   margin-block: calc(var(--spacing) * 2);
   max-width: 580px;

@@ -1,13 +1,13 @@
 <section class="py-10  bg-[#F5F5F5]">
     <div class="hale_container flex flex-col justify-center items-center">
-        <h2 class="h2">
+        <p class="h2">
             Available Worldwide
-        </h2>
+        </p>
         <!-- FAQs -->
         <div id="avail_faqs" >
             <div class="max-w-[1080px] mt-10 grid gap-5 md:grid-cols-1 grid-cols-1 mx-auto ">
                 <div class="avail-faq-item border border-white rounded-xl bg-secondary">
-                    <h3 class="avail-faq-title w-full flex items-center justify-between md:px-8 px-4 md:py-5.5 py-3">
+                    <p class="avail-faq-title w-full flex items-center justify-between md:px-8 px-4 md:py-5.5 py-3">
                         <span class="text-lg font-bold text-white">
                             United Kingdom
                             <span class="text-xs font-normal text-white">
@@ -17,7 +17,7 @@
                         <span class="text-xl">
                             <i class="fa fa-chevron-down text-white transition-transform duration-300"></i>
                         </span>
-                    </h3>
+                    </p>
                     <div
                          class="avail-faq-content max-h-[450px] overflow-hidden transition-all duration-200 border-t border-white">
                         <div class="md:px-8 px-4 md:py-5.5 py-3 grid md:grid-cols-2 grid-cols-1 gap-5">
@@ -63,7 +63,7 @@
                     </div>
                 </div>
                 <div class="avail-faq-item border border-white rounded-xl  bg-secondary">
-                    <h3 class="avail-faq-title w-full flex items-center justify-between md:px-8 px-4 md:py-5.5 py-3">
+                    <p class="avail-faq-title w-full flex items-center justify-between md:px-8 px-4 md:py-5.5 py-3">
                         <span class="text-lg font-bold text-white">
                             International
                             <span class="text-xs font-normal text-white">
@@ -73,7 +73,7 @@
                         <span class="text-xl">
                             <i class="fa fa-chevron-down text-white transition-transform duration-300"></i>
                         </span>
-                    </h3>
+                    </p>
                     <div
                         class="avail-faq-content max-h-0 overflow-hidden transition-all duration-200 border-t-0 border-white ">
                         <div class="md:px-8 px-4 md:py-5.5 py-3 grid md:grid-cols-2 grid-cols-1 gap-5">
