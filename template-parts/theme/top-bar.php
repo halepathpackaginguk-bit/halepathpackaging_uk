@@ -13,13 +13,7 @@ $marquee_items = [
 <div class="bg-secondary py-2.5 hidden md:block">
     <div class="hale_container flex items-center justify-between">
         <ul class="flex items-center divide-x-2 divide-white">
-            <li>
-                <a href="https://halepathpackaging.com"
-                    class="text-sm font-normal text-white flex items-center gap-1 px-2 cursor-pointer">
-                    <img src="<?php echo esc_url(get_template_directory_uri('/')); ?>/assets/images/usa.png" alt="flag"
-                        width={24} height={24} />
-                </a>
-            </li>
+            
             <li>
                 <a href="tel:+4401213186768" class="top_links">
                     <i class="fas fa-phone-alt" aria-hidden="true"></i>
@@ -55,6 +49,13 @@ $marquee_items = [
             </div>
         </div>
         <ul class="flex items-center divide-x-2 divide-white">
+            <li>
+                <a href="https://halepathpackaging.com"
+                    class="mr-1.5">
+                    <img src="<?php echo esc_url(get_template_directory_uri('/')); ?>/assets/images/usa.png" alt="flag"
+                        width="24" height="24px" />
+                </a>
+            </li>
             <li>
                 <a href="<?php echo esc_url(home_url('/products/')); ?>" class="top_links">All Products</a>
             </li>
