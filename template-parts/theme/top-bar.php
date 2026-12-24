@@ -14,6 +14,13 @@ $marquee_items = [
     <div class="hale_container flex items-center justify-between">
         <ul class="flex items-center divide-x-2 divide-white">
             <li>
+                <a href="https://halepathpackaging.com"
+                    class="text-sm font-normal text-white flex items-center gap-1 px-2 cursor-pointer">
+                    <img src="<?php echo esc_url(get_template_directory_uri('/')); ?>/assets/images/usa.png" alt="flag"
+                        width={24} height={24} />
+                </a>
+            </li>
+            <li>
                 <a href="tel:+4401213186768" class="top_links">
                     <i class="fas fa-phone-alt" aria-hidden="true"></i>
                     01213186768
@@ -32,17 +39,17 @@ $marquee_items = [
                 class="marquee-track flex w-max items-center motion-safe:animate-marquee hover:[animation-play-state:paused]">
 
                 <?php for ($copy = 0; $copy < 2; $copy++): ?>
-                    <div
-                        class="marquee-group flex shrink-0 items-center gap-8 py-3 pr-8 text-sm font-medium tracking-wide sm:gap-12">
+                <div
+                    class="marquee-group flex shrink-0 items-center gap-8 py-3 pr-8 text-sm font-medium tracking-wide sm:gap-12">
 
-                        <?php foreach ($marquee_items as $item): ?>
-                            <div class="flex shrink-0 items-center gap-3 whitespace-nowrap">
-                                <span class="text-white" aria-hidden="true">|</span>
-                                <span><?php echo esc_html($item); ?></span>
-                            </div>
-                        <?php endforeach; ?>
-
+                    <?php foreach ($marquee_items as $item): ?>
+                    <div class="flex shrink-0 items-center gap-3 whitespace-nowrap">
+                        <span class="text-white" aria-hidden="true">|</span>
+                        <span><?php echo esc_html($item); ?></span>
                     </div>
+                    <?php endforeach; ?>
+
+                </div>
                 <?php endfor; ?>
 
             </div>
