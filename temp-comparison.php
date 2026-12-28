@@ -293,75 +293,44 @@ $product_b_link = get_post_meta(get_the_ID(), 'product_b_link', true) ?: home_ur
             </section>
 
             <!-- FAQ Section -->
-            <section class="mb-16">
-                <h2 class="text-3xl font-bold text-gray-900 mb-8">Frequently Asked Questions</h2>
+            <?php
+            $faq_data = get_post_meta(get_the_ID(), 'faq_items', true);
+            if (empty($faq_data) || !is_array($faq_data)) {
+                // Default comparison FAQs
+                $faq_data = array(
+                    array(
+                        'question' => "What's the main difference between {$product_a_name} and {$product_b_name}?",
+                        'answer' => "{$product_a_name} are typically made from multiple layers of paperboard or kraft, offering excellent protection and a professional appearance. {$product_b_name} feature a rigid inner board wrapped in decorative paper, providing a premium, luxurious feel ideal for high-end products."
+                    ),
+                    array(
+                        'question' => "Which is more expensive: {$product_a_name} or {$product_b_name}?",
+                        'answer' => "{$product_b_name} generally cost more per unit due to the materials and construction process. However, they can command higher retail prices and enhance perceived product value. {$product_a_name} offer excellent value for high-volume orders."
+                    ),
+                    array(
+                        'question' => "Can I get custom printing on both types?",
+                        'answer' => "Yes! Both {$product_a_name} and {$product_b_name} can be fully customised with your branding. We offer digital printing, offset printing, foil stamping, embossing, and lamination for both options."
+                    ),
+                    array(
+                        'question' => "What's the minimum order quantity for each?",
+                        'answer' => "Our minimum order quantities vary: {$product_a_name} can be ordered from as few as 100 units, while {$product_b_name} typically require a minimum of 250 units. Contact us for specific pricing based on your quantities."
+                    ),
+                    array(
+                        'question' => "Are both options eco-friendly?",
+                        'answer' => "Yes, we offer sustainable options for both. {$product_a_name} are often made from recycled content and are fully recyclable. {$product_b_name} can be produced with FSC-certified materials and sustainable wrapping papers."
+                    ),
+                    array(
+                        'question' => "How long does production take for each?",
+                        'answer' => "Standard production time for {$product_a_name} is 11-14 business days. {$product_b_name} typically take 14-18 business days due to the additional construction steps. Rush orders may be available for both."
+                    )
+                );
+            }
 
-                <div class="space-y-4" id="comparison-faq">
-                    <?php
-                    $faq_data = get_post_meta(get_the_ID(), 'faq_items', true);
-                    if (!empty($faq_data) && is_array($faq_data)):
-                        foreach ($faq_data as $index => $faq):
-                            ?>
-                            <div class="border border-gray-200 rounded-lg overflow-hidden">
-                                <button class="w-full px-6 py-4 text-left bg-gray-50 hover:bg-gray-100 flex justify-between items-center faq-question" data-index="<?php echo $index; ?>">
-                                    <span class="font-semibold text-gray-900 pr-4"><?php echo esc_html($faq['question']); ?></span>
-                                    <svg class="w-5 h-5 text-gray-500 transform transition-transform faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                                    </svg>
-                                </button>
-                                <div class="faq-answer px-6 pb-4 hidden">
-                                    <p class="text-gray-600"><?php echo esc_html($faq['answer']); ?></p>
-                                </div>
-                            </div>
-                            <?php
-                        endforeach;
-                    else:
-                        // Default comparison FAQs
-                        $default_faqs = array(
-                            array(
-                                'question' => "What's the main difference between {$product_a_name} and {$product_b_name}?",
-                                'answer' => "{$product_a_name} are typically made from multiple layers of paperboard or kraft, offering excellent protection and a professional appearance. {$product_b_name} feature a rigid inner board wrapped in decorative paper, providing a premium, luxurious feel ideal for high-end products."
-                            ),
-                            array(
-                                'question' => "Which is more expensive: {$product_a_name} or {$product_b_name}?",
-                                'answer' => "{$product_b_name} generally cost more per unit due to the materials and construction process. However, they can command higher retail prices and enhance perceived product value. {$product_a_name} offer excellent value for high-volume orders."
-                            ),
-                            array(
-                                'question' => "Can I get custom printing on both types?",
-                                'answer' => "Yes! Both {$product_a_name} and {$product_b_name} can be fully customised with your branding. We offer digital printing, offset printing, foil stamping, embossing, and lamination for both options."
-                            ),
-                            array(
-                                'question' => "What's the minimum order quantity for each?",
-                                'answer' => "Our minimum order quantities vary: {$product_a_name} can be ordered from as few as 100 units, while {$product_b_name} typically require a minimum of 250 units. Contact us for specific pricing based on your quantities."
-                            ),
-                            array(
-                                'question' => "Are both options eco-friendly?",
-                                'answer' => "Yes, we offer sustainable options for both. {$product_a_name} are often made from recycled content and are fully recyclable. {$product_b_name} can be produced with FSC-certified materials and sustainable wrapping papers."
-                            ),
-                            array(
-                                'question' => "How long does production take for each?",
-                                'answer' => "Standard production time for {$product_a_name} is 11-14 business days. {$product_b_name} typically take 14-18 business days due to the additional construction steps. Rush orders may be available for both."
-                            )
-                        );
-                        foreach ($default_faqs as $index => $faq):
-                            ?>
-                            <div class="border border-gray-200 rounded-lg overflow-hidden">
-                                <button class="w-full px-6 py-4 text-left bg-gray-50 hover:bg-gray-100 flex justify-between items-center faq-question" data-index="<?php echo $index; ?>">
-                                    <span class="font-semibold text-gray-900 pr-4"><?php echo esc_html($faq['question']); ?></span>
-                                    <svg class="w-5 h-5 text-gray-500 transform transition-transform faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                                    </svg>
-                                </button>
-                                <div class="faq-answer px-6 pb-4 hidden">
-                                    <p class="text-gray-600"><?php echo esc_html($faq['answer']); ?></p>
-                                </div>
-                            </div>
-                            <?php
-                        endforeach;
-                    endif;
-                    ?>
-                </div>
-            </section>
+            get_template_part('template-parts/faq-accordion', null, [
+                'faqs' => $faq_data,
+                'id'   => 'comparison-faq',
+                'class' => 'mb-16',
+            ]);
+            ?>
 
             <!-- CTA Section -->
             <section class="bg-gray-900 rounded-2xl p-8 text-center text-white">
@@ -420,27 +389,5 @@ $product_b_link = get_post_meta(get_the_ID(), 'product_b_link', true) ?: home_ur
         </div>
     </div>
 </main>
-
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-    const faqQuestions = document.querySelectorAll('.faq-question');
-    faqQuestions.forEach(function(question) {
-        question.addEventListener('click', function() {
-            const answer = this.nextElementSibling;
-            const icon = this.querySelector('.faq-icon');
-
-            document.querySelectorAll('.faq-answer').forEach(function(a) {
-                if (a !== answer) a.classList.add('hidden');
-            });
-            document.querySelectorAll('.faq-icon').forEach(function(i) {
-                if (i !== icon) i.classList.remove('rotate-180');
-            });
-
-            answer.classList.toggle('hidden');
-            icon.classList.toggle('rotate-180');
-        });
-    });
-});
-</script>
 
 <?php get_footer(); ?>

@@ -175,83 +175,52 @@ get_header();
                 </section>
 
                 <!-- FAQ Section -->
-                <section class="mb-12">
-                    <h2 class="text-3xl font-bold text-gray-900 mb-8">Frequently Asked Questions</h2>
+                <?php
+                $faq_data = get_post_meta(get_the_ID(), 'faq_items', true);
+                if (empty($faq_data) || !is_array($faq_data)) {
+                    // Default FAQs for the industry
+                    $faq_data = array(
+                        array(
+                            'question' => 'What types of packaging do you offer for this industry?',
+                            'answer' => 'We offer a comprehensive range of packaging solutions including corrugated boxes, rigid gift boxes, mailer boxes, flexible packaging, stand-up pouches, and custom-printed cartons. All can be tailored to your specific product requirements.'
+                        ),
+                        array(
+                            'question' => 'What is the minimum order quantity?',
+                            'answer' => 'Our minimum order quantity varies by product type. For standard corrugated boxes, we offer MOQs as low as 100 units. For rigid boxes and specialty packaging, the minimum is typically 250 units. Contact us for specific requirements.'
+                        ),
+                        array(
+                            'question' => 'How long does production take?',
+                            'answer' => 'Standard production lead time is 11-14 business days from artwork approval. Rush orders may be available for an additional fee. We also offer expedited shipping options for urgent requirements.'
+                        ),
+                        array(
+                            'question' => 'Do you offer sustainable packaging options?',
+                            'answer' => 'Yes! We offer FSC-certified paper, recyclable materials, biodegradable options, and compostable packaging. Our team can help you choose the most sustainable solution that meets your brand and budget requirements.'
+                        ),
+                        array(
+                            'question' => 'Can I get a sample before placing a full order?',
+                            'answer' => 'Absolutely. We provide samples for all our packaging products. Sample costs are typically credited toward your first full order. Contact us to request samples of your chosen packaging style.'
+                        ),
+                        array(
+                            'question' => 'What printing options are available?',
+                            'answer' => 'We offer digital printing, offset printing, UV printing, foil stamping, embossing, debossing, and lamination. Our design team can help you choose the best printing method for your brand and budget.'
+                        ),
+                        array(
+                            'question' => 'Do you ship across the UK?',
+                            'answer' => 'Yes, we deliver across England, Scotland, Wales, and Northern Ireland. We also serve international customers in Europe, North America, Asia-Pacific, and the Middle East. Shipping costs vary by location and order size.'
+                        ),
+                        array(
+                            'question' => 'What file formats do you accept for artwork?',
+                            'answer' => 'We accept Adobe Illustrator (.ai), Adobe PDF (.pdf), and high-resolution PNG/JPEG files. For best results, we recommend vector files at 300 DPI with 3mm bleed. Our design team can assist with artwork preparation if needed.'
+                        )
+                    );
+                }
 
-                    <div class="space-y-4" id="faq-accordion">
-                        <?php
-                        $faq_data = get_post_meta(get_the_ID(), 'faq_items', true);
-                        if (!empty($faq_data) && is_array($faq_data)):
-                            foreach ($faq_data as $index => $faq):
-                                ?>
-                                <div class="border border-gray-200 rounded-lg overflow-hidden">
-                                    <button class="w-full px-6 py-4 text-left bg-gray-50 hover:bg-gray-100 flex justify-between items-center faq-question" data-index="<?php echo $index; ?>">
-                                        <span class="font-semibold text-gray-900 pr-4"><?php echo esc_html($faq['question']); ?></span>
-                                        <svg class="w-5 h-5 text-gray-500 transform transition-transform faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                                        </svg>
-                                    </button>
-                                    <div class="faq-answer px-6 pb-4 hidden">
-                                        <p class="text-gray-600"><?php echo esc_html($faq['answer']); ?></p>
-                                    </div>
-                                </div>
-                                <?php
-                            endforeach;
-                        else:
-                            // Default FAQs for the industry
-                            $default_faqs = array(
-                                array(
-                                    'question' => 'What types of packaging do you offer for this industry?',
-                                    'answer' => 'We offer a comprehensive range of packaging solutions including corrugated boxes, rigid gift boxes, mailer boxes, flexible packaging, stand-up pouches, and custom-printed cartons. All can be tailored to your specific product requirements.'
-                                ),
-                                array(
-                                    'question' => 'What is the minimum order quantity?',
-                                    'answer' => 'Our minimum order quantity varies by product type. For standard corrugated boxes, we offer MOQs as low as 100 units. For rigid boxes and specialty packaging, the minimum is typically 250 units. Contact us for specific requirements.'
-                                ),
-                                array(
-                                    'question' => 'How long does production take?',
-                                    'answer' => 'Standard production lead time is 11-14 business days from artwork approval. Rush orders may be available for an additional fee. We also offer expedited shipping options for urgent requirements.'
-                                ),
-                                array(
-                                    'question' => 'Do you offer sustainable packaging options?',
-                                    'answer' => 'Yes! We offer FSC-certified paper, recyclable materials, biodegradable options, and compostable packaging. Our team can help you choose the most sustainable solution that meets your brand and budget requirements.'
-                                ),
-                                array(
-                                    'question' => 'Can I get a sample before placing a full order?',
-                                    'answer' => 'Absolutely. We provide samples for all our packaging products. Sample costs are typically credited toward your first full order. Contact us to request samples of your chosen packaging style.'
-                                ),
-                                array(
-                                    'question' => 'What printing options are available?',
-                                    'answer' => 'We offer digital printing, offset printing, UV printing, foil stamping, embossing, debossing, and lamination. Our design team can help you choose the best printing method for your brand and budget.'
-                                ),
-                                array(
-                                    'question' => 'Do you ship across the UK?',
-                                    'answer' => 'Yes, we deliver across England, Scotland, Wales, and Northern Ireland. We also serve international customers in Europe, North America, Asia-Pacific, and the Middle East. Shipping costs vary by location and order size.'
-                                ),
-                                array(
-                                    'question' => 'What file formats do you accept for artwork?',
-                                    'answer' => 'We accept Adobe Illustrator (.ai), Adobe PDF (.pdf), and high-resolution PNG/JPEG files. For best results, we recommend vector files at 300 DPI with 3mm bleed. Our design team can assist with artwork preparation if needed.'
-                                )
-                            );
-                            foreach ($default_faqs as $index => $faq):
-                                ?>
-                                <div class="border border-gray-200 rounded-lg overflow-hidden">
-                                    <button class="w-full px-6 py-4 text-left bg-gray-50 hover:bg-gray-100 flex justify-between items-center faq-question" data-index="<?php echo $index; ?>">
-                                        <span class="font-semibold text-gray-900 pr-4"><?php echo esc_html($faq['question']); ?></span>
-                                        <svg class="w-5 h-5 text-gray-500 transform transition-transform faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                                        </svg>
-                                    </button>
-                                    <div class="faq-answer px-6 pb-4 hidden">
-                                        <p class="text-gray-600"><?php echo esc_html($faq['answer']); ?></p>
-                                    </div>
-                                </div>
-                                <?php
-                            endforeach;
-                        endif;
-                        ?>
-                    </div>
-                </section>
+                get_template_part('template-parts/faq-accordion', null, [
+                    'faqs' => $faq_data,
+                    'id'   => 'faqs-section',
+                    'class' => 'mb-12',
+                ]);
+                ?>
             </div>
 
             <!-- Sidebar -->
@@ -343,29 +312,5 @@ get_header();
         </a>
     </div>
 </section>
-
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-    const faqQuestions = document.querySelectorAll('.faq-question');
-    faqQuestions.forEach(function(question) {
-        question.addEventListener('click', function() {
-            const answer = this.nextElementSibling;
-            const icon = this.querySelector('.faq-icon');
-
-            // Close all other answers
-            document.querySelectorAll('.faq-answer').forEach(function(a) {
-                if (a !== answer) a.classList.add('hidden');
-            });
-            document.querySelectorAll('.faq-icon').forEach(function(i) {
-                if (i !== icon) i.classList.remove('rotate-180');
-            });
-
-            // Toggle current answer
-            answer.classList.toggle('hidden');
-            icon.classList.toggle('rotate-180');
-        });
-    });
-});
-</script>
 
 <?php get_footer(); ?>
