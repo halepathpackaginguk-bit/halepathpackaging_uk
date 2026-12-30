@@ -33,28 +33,22 @@ $marquee_items = [
                 class="marquee-track flex w-max items-center motion-safe:animate-marquee hover:[animation-play-state:paused]">
 
                 <?php for ($copy = 0; $copy < 2; $copy++): ?>
-                <div
-                    class="marquee-group flex shrink-0 items-center gap-8 py-3 pr-8 text-sm font-medium tracking-wide sm:gap-12">
+                    <div
+                        class="marquee-group flex shrink-0 items-center gap-8 py-3 pr-8 text-sm font-medium tracking-wide sm:gap-12">
 
-                    <?php foreach ($marquee_items as $item): ?>
-                    <div class="flex shrink-0 items-center gap-3 whitespace-nowrap">
-                        <span class="text-white" aria-hidden="true">|</span>
-                        <span><?php echo esc_html($item); ?></span>
+                        <?php foreach ($marquee_items as $item): ?>
+                            <div class="flex shrink-0 items-center gap-3 whitespace-nowrap">
+                                <span class="text-white" aria-hidden="true">|</span>
+                                <span><?php echo esc_html($item); ?></span>
+                            </div>
+                        <?php endforeach; ?>
+
                     </div>
-                    <?php endforeach; ?>
-
-                </div>
                 <?php endfor; ?>
 
             </div>
         </div>
         <ul class="flex items-center divide-x-2 divide-white">
-            <li>
-                <a href="https://halepathpackaging.com" >
-                    <img src="<?php echo esc_url(get_template_directory_uri('/')); ?>/assets/images/usa.png" alt="flag"
-                        width="28px" height="28px" class="pr-1" />
-                </a>
-            </li>
             <li>
                 <a href="<?php echo esc_url(home_url('/products/')); ?>" class="top_links">All Products</a>
             </li>
@@ -90,7 +84,14 @@ $marquee_items = [
         </div>
 
         <!-- Buttons -->
-        <div class="xl:w-1/4 sm:w-1/3 hidden lg:flex gap-5 justify-end">
+        <div class="xl:w-[30%] sm:w-1/3 hidden lg:flex gap-5 justify-end items-center">
+            <a href="https://halepathpackaging.com" class="cursor-pointer relative group">
+                <img src="<?php echo esc_url(get_template_directory_uri('/')); ?>/assets/images/usa.png" alt="flag"
+                    width="28px" height="28px" class="pr-1" />
+                <span
+                    class="hidden group-hover:block absolute -top-4 w-0 group-hover:w-[80px] h-0 group-hover:h-full left-1/2 -translate-x-1/2 transition-all ease-in-out duration-300 text-xs font-medium">Visit
+                    Website</span>
+            </a>
             <a href="https://wa.me/447893945259" target="_blank" rel="noopener noreferrer"
                 class="border-2 border-secondary px-5 py-2 text-[13px] uppercase font-medium text-secondary rounded-full hover:bg-secondary hover:text-white">
                 <i class="fab fa-whatsapp mr-1.5" aria-hidden="true"></i> WhatsApp
