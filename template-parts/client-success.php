@@ -1,4 +1,5 @@
 <?php
+
 $client_stories = [
     [
         'image' => get_template_directory_uri() . '/assets/images/team/teammain.png',
@@ -58,7 +59,7 @@ $client_stories = [
                 </p>
 
                 <h3>
-                   Your Success Is Our Priority - And Our Custom Packaging Proves It.
+                    Your Success Is Our Priority - And Our Custom Packaging Proves It.
                 </h3>
             </div>
 
@@ -97,39 +98,49 @@ $client_stories = [
         </div>
 
         <!-- RIGHT VIDEO THUMBNAILS -->
+
         <div class="relative z-10 lg:col-span-7 lg:self-start">
 
-            <div class="grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-3 lg:gap-3">
+            <div class="client-stories-slider grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-3 lg:gap-3">
 
                 <?php foreach ($client_stories as $index => $story): ?>
 
-                    <button type="button"
-                        class="group relative aspect-[3/4] w-full overflow-hidden rounded-xl bg-black/30 shadow-lg focus:outline-none focus-visible:ring-4 focus-visible:ring-[#5bc7d2]"
-                        data-client-video="<?php echo esc_url($story['video']); ?>"
-                        aria-label="<?php echo esc_attr('Play video: ' . $story['alt']); ?>">
-                        <img src="<?php echo esc_url($story['image']); ?>" alt="<?php echo esc_attr($story['alt']); ?>"
-                            class="h-full w-full object-cover transition duration-500 group-hover:scale-110" loading="lazy">
+                    <div class="client-story-slide md:px-0 px-2">
 
-                        <!-- Hover overlay -->
-                        <span class="absolute inset-0 bg-black/10 transition group-hover:bg-black/40"></span>
+                        <button type="button"
+                            class="group relative aspect-[9/16] w-full overflow-hidden rounded-xl bg-black/30 shadow-lg focus:outline-none focus-visible:ring-4 focus-visible:ring-[#5bc7d2]"
+                            data-client-video="<?php echo esc_url($story['video']); ?>"
+                            aria-label="<?php echo esc_attr('Play video: ' . $story['alt']); ?>">
 
-                        <!-- Play button -->
-                        <span class="absolute inset-0 flex items-center justify-center">
-                            <span
-                                class="flex h-12 w-12 items-center justify-center rounded-full bg-white/90 text-[#102638] shadow-lg transition duration-300 group-hover:scale-110 group-hover:bg-[#5bc7d2]">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
-                                    class="ml-1 h-6 w-6" aria-hidden="true">
-                                    <path
-                                        d="M7 4.5a1 1 0 0 1 1.5-.86l11 7.5a1 1 0 0 1 0 1.72l-11 7.5A1 1 0 0 1 7 19.5v-15Z" />
-                                </svg>
+                            <img src="<?php echo esc_url($story['image']); ?>" alt="<?php echo esc_attr($story['alt']); ?>"
+                                class="h-full w-full object-cover transition duration-500 group-hover:scale-110"
+                                loading="lazy">
+
+                            <span class="absolute inset-0 bg-black/10 transition group-hover:bg-black/40"></span>
+
+                            <span class="absolute inset-0 flex items-center justify-center">
+                                <span
+                                    class="flex h-12 w-12 items-center justify-center rounded-full bg-white/90 text-[#102638] shadow-lg transition duration-300 group-hover:scale-110 group-hover:bg-[#5bc7d2]">
+
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                        class="ml-1 h-6 w-6" aria-hidden="true">
+                                        <path
+                                            d="M7 4.5a1 1 0 0 1 1.5-.86l11 7.5a1 1 0 0 1 0 1.72l-11 7.5A1 1 0 0 1 7 19.5v-15Z" />
+                                    </svg>
+
+                                </span>
                             </span>
-                        </span>
-                    </button>
+
+                        </button>
+
+                    </div>
 
                 <?php endforeach; ?>
 
             </div>
+
         </div>
+
 
     </div>
 </section>

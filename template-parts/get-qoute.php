@@ -27,7 +27,7 @@ $steps = [
     class='md:py-14 py-10 relative bg-center bg-no-repeat bg-cover before:content-[""] before:absolute before:w-full before:bg-[#191919]  before:h-full before:top-0'
     style="background-image: url('<?php echo get_template_directory_uri(); ?>/assets/images/qoute-bg.png'">
     <div class="hale_container relative z-10 flex md:flex-row flex-col gap-7">
-        <div class="md:w-1/2 w-full">
+        <div class="md:w-1/2 w-full md:block hidden">
 
             <div
                 class="bg-white/5 backdrop-blur-[10px] h-full max-w-[546px] mx-auto rounded-2xl md:px-14 md:py-8 p-8 md:gap-12 gap-12 flex flex-col">

@@ -1,4 +1,5 @@
 <?php
+
 /**
  * The template for displaying the footer
  *
@@ -26,6 +27,7 @@
                 <span class=""></span>
             </p>
             <?php
+
             wp_nav_menu(array(
                 'theme_location' => 'company',
                 'container' => false,
@@ -43,6 +45,7 @@
                 <span class=""></span>
             </p>
             <?php
+
             wp_nav_menu(array(
                 'theme_location' => 'innovation',
                 'container' => false,
@@ -60,6 +63,7 @@
                 <span class=""></span>
             </p>
             <?php
+
             wp_nav_menu(array(
                 'theme_location' => 'packaging',
                 'container' => false,
@@ -77,6 +81,7 @@
                 <span class=""></span>
             </p>
             <?php
+
             wp_nav_menu(array(
                 'theme_location' => 'services',
                 'container' => false,
@@ -102,9 +107,9 @@
                     2AL
                 </li>
                 <li><a href="tel:+4401213186768" class="footer_link">
-                        +44 01213186768</a></li>
+                    +44 01213186768</a></li>
                 <li><a href="mailto:sales@halepathpackaging.co.uk" target="_blank" class="footer_link">
-                        sales@halepathpackaging.co.uk</a></li>
+                    sales@halepathpackaging.co.uk</a></li>
             </ul>
         </div>
     </div>
@@ -137,21 +142,21 @@
     <div
         class="hale_container flex md:flex-row flex-col md:items-center justify-between 2xl:gap-7 md:gap-4 gap-7 mt-7 py-2.5">
         <div class="flex gap-3 items-center">
-            <a href="<?php echo home_url(); ?>"><img
-                    src="<?php echo get_template_directory_uri(); ?>/assets/images/logo.png" alt="logo" loading="lazy"
+            <a href="<?php echo home_url(); ?>">
+                <img src="<?php echo get_template_directory_uri(); ?>/assets/images/logo.png" alt="logo" loading="lazy"
                     decoding="async"></a>
             <ul class="flex items-center gap-3">
                 <li><a href="https://www.facebook.com/profile.php?id=61586916928562" target="_blank"
-                        class="text-2xl inline-flex">
-                        <i class="fab fa-facebook-f text-title_Clr hover:text-primary"></i></a></li>
+                    class="text-2xl inline-flex">
+                    <i class="fab fa-facebook-f text-2xl text-title_Clr hover:text-primary"></i></a></li>
                 <li><a href="https://www.instagram.com/halepathpackaging.uk?igsh=MW1tY3pyczV2emdzNw%3D%3D"
-                        target="_blank" class="text-2xl inline-flex">
-                        <i class="fab fa-instagram text-title_Clr hover:text-primary"></i></a></li>
+                    target="_blank" class="text-2xl inline-flex">
+                    <i class="fab fa-instagram text-2xl text-title_Clr hover:text-primary"></i></a></li>
                 <li><a href="https://www.tiktok.com/@halepathpackaging?_r=1&_t=ZS-957Rlv6JhMV" target="_blank"
-                        class="text-2xl inline-flex">
-                        <i class="fa-brands fa-tiktok text-title_Clr hover:text-primary"></i></a></li>
+                    class="text-2xl inline-flex">
+                    <i class="fa-brands fa-tiktok text-2xl text-title_Clr hover:text-primary"></i></a></li>
                 <li><a href="https://wa.me/447893945259" target="_blank" class="text-2xl inline-flex">
-                        <i class="fa-brands fa-whatsapp text-title_Clr hover:text-primary"></i></a></li>
+                    <i class="fa-brands fa-whatsapp text-2xl text-title_Clr hover:text-primary"></i></a></li>
             </ul>
         </div>
         <div class="">
@@ -217,7 +222,8 @@
                     12:30 <i class="fa-solid fa-check-double text-[#53BDEB] text-[10px]"></i>
                 </p>
             </div>
-            <a href="https://wa.me/447893945259?text=<?php echo rawurlencode('Hello Hale Path Packaging! I have a question.'); ?>"
+            <a
+                href="https://wa.me/447893945259?text=<?php echo rawurlencode('Hello Hale Path Packaging! I have a question.'); ?>"
                 target="_blank"
                 class="wa-chat-btn group mt-4 flex items-center justify-center gap-2.5 w-full text-white font-bold text-[15px] py-3.5 rounded-full relative overflow-hidden">
                 <i class="fab fa-whatsapp text-2xl group-hover:rotate-12 transition-transform"></i>
@@ -242,97 +248,97 @@
 </div>
 <?php wp_footer(); ?>
 <script>
-document.addEventListener("DOMContentLoaded", function() {
-    const popup = document.getElementById('quotePopup');
-    const closeBtn = document.getElementById('closeQuote_Popup');
-    const openBtn = document.getElementById('openQuotePopup');
-    const popupWidth = 850;
-    // OPEN POPUP
-    openBtn?.addEventListener('click', () => {
-        popup?.classList.remove('translate-x-full', 'opacity-0', 'pointer-events-none');
-        popup?.classList.add('translate-x-0', 'opacity-100');
+    document.addEventListener("DOMContentLoaded", function() {
+        const popup = document.getElementById('quotePopup');
+        const closeBtn = document.getElementById('closeQuote_Popup');
+        const openBtn = document.getElementById('openQuotePopup');
+        const popupWidth = 850;
+        // OPEN POPUP
+        openBtn?.addEventListener('click', () => {
+            popup?.classList.remove('translate-x-full', 'opacity-0', 'pointer-events-none');
+            popup?.classList.add('translate-x-0', 'opacity-100');
 
-        // Move button left
-        openBtn.style.right = popupWidth + "px";
-    });
+            // Move button left
+            openBtn.style.right = popupWidth + "px";
+        });
 
-    // CLOSE POPUP (icon click)
-    closeBtn?.addEventListener('click', closePopup);
+        // CLOSE POPUP (icon click)
+        closeBtn?.addEventListener('click', closePopup);
 
-    // CLOSE when clicking outside
-    popup?.addEventListener('click', (e) => {
-        if (e.target === popup) {
-            closePopup();
+        // CLOSE when clicking outside
+        popup?.addEventListener('click', (e) => {
+            if (e.target === popup) {
+                closePopup();
+            }
+        });
+
+        // CLOSE with ESC key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === "Escape") {
+                closePopup();
+            }
+        });
+
+        function closePopup() {
+            popup?.classList.add('translate-x-full', 'opacity-0', 'pointer-events-none');
+            popup?.classList.remove('translate-x-0', 'opacity-100');
+
+            // Move button back to original position
+            openBtn.style.right = "20px";
         }
+
     });
-
-    // CLOSE with ESC key
-    document.addEventListener('keydown', (e) => {
-        if (e.key === "Escape") {
-            closePopup();
-        }
-    });
-
-    function closePopup() {
-        popup?.classList.add('translate-x-full', 'opacity-0', 'pointer-events-none');
-        popup?.classList.remove('translate-x-0', 'opacity-100');
-
-        // Move button back to original position
-        openBtn.style.right = "20px";
-    }
-
-});
 </script>
 
 <script>
-document.addEventListener("DOMContentLoaded", function() {
-    const waBox = document.getElementById('waChatBox');
-    const waBtn = document.getElementById('waChatBtn');
-    const waBadge = waBtn?.querySelector('.wa-badge');
+    document.addEventListener("DOMContentLoaded", function() {
+        const waBox = document.getElementById('waChatBox');
+        const waBtn = document.getElementById('waChatBtn');
+        const waBadge = waBtn?.querySelector('.wa-badge');
 
-    waBtn?.addEventListener('click', () => {
-        waBox?.classList.toggle('hidden');
-        waBadge?.classList.add('hidden');
-    });
+        waBtn?.addEventListener('click', () => {
+            waBox?.classList.toggle('hidden');
+            waBadge?.classList.add('hidden');
+        });
 
-    document.addEventListener('click', (e) => {
-        const widget = document.getElementById('waChatWidget');
-        if (widget && !widget.contains(e.target)) {
-            waBox?.classList.add('hidden');
-            waBadge?.classList.remove('hidden');
-        }
+        document.addEventListener('click', (e) => {
+            const widget = document.getElementById('waChatWidget');
+            if (widget && !widget.contains(e.target)) {
+                waBox?.classList.add('hidden');
+                waBadge?.classList.remove('hidden');
+            }
+        });
     });
-});
 </script>
 
 <!--Start of Tawk.to Script (deferred until first interaction to keep it out of the critical path)-->
 <script type="text/javascript">
-(function() {
-    var loaded = false;
+    (function() {
+        var loaded = false;
 
-    function loadTawk() {
-        if (loaded) return;
-        loaded = true;
-        window.Tawk_API = window.Tawk_API || {};
-        window.Tawk_LoadStart = new Date();
-        var s1 = document.createElement('script');
-        var s0 = document.getElementsByTagName('script')[0];
-        s1.async = true;
-        s1.src = 'https://embed.tawk.to/6158671cd326717cb68465b2/1fh0l5idi';
-        s1.charset = 'UTF-8';
-        s1.setAttribute('crossorigin', '*');
-        s0.parentNode.insertBefore(s1, s0);
-    }
-    ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'].forEach(function(evt) {
-        window.addEventListener(evt, loadTawk, {
-            once: true,
-            passive: true
+        function loadTawk() {
+            if (loaded) return;
+            loaded = true;
+            window.Tawk_API = window.Tawk_API || {};
+            window.Tawk_LoadStart = new Date();
+            var s1 = document.createElement('script');
+            var s0 = document.getElementsByTagName('script')[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/6158671cd326717cb68465b2/1fh0l5idi';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        }
+        ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'].forEach(function(evt) {
+            window.addEventListener(evt, loadTawk, {
+                once: true,
+                passive: true
+            });
         });
-    });
-    window.addEventListener('load', function() {
-        setTimeout(loadTawk, 3500);
-    });
-})();
+        window.addEventListener('load', function() {
+            setTimeout(loadTawk, 3500);
+        });
+    })();
 </script>
 <!--End of Tawk.to Script-->
 

@@ -279,3 +279,45 @@ jQuery(document).ready(function ($) {
     });
 
 });
+
+
+jQuery(document).ready(function ($) {
+
+    const $slider = $('.client-stories-slider');
+
+    function initClientSlider() {
+
+        if ($(window).width() < 768) {
+
+            if (!$slider.hasClass('slick-initialized')) {
+
+                $slider.slick({
+                    slidesToShow: 2,
+                    slidesToScroll: 1,
+                    infinite: true,
+                    autoplay: false,
+                    autoplaySpeed: 3000,
+                    speed: 600,
+                    arrows: true,
+                    dots: false,
+                    pauseOnHover: true,
+                    swipeToSlide: true
+                });
+
+            }
+
+        } else {
+
+            if ($slider.hasClass('slick-initialized')) {
+                $slider.slick('unslick');
+            }
+
+        }
+
+    }
+
+    initClientSlider();
+
+    $(window).on('resize orientationchange', initClientSlider);
+
+});
