@@ -62,11 +62,11 @@ $circular_slides = [
         </div>
 
         <!-- Slider Main Wrapper -->
-        <div id="circularEconomySlider" class="grid grid-cols-1 items-center gap-8 lg:grid-cols-[40%_60%] lg:gap-5"
+        <div id="circularEconomySlider" class="grid grid-cols-1 items-center md:gap-8 gap-24 lg:grid-cols-[40%_60%] lg:gap-5"
             data-slides='<?php echo esc_attr(wp_json_encode($circular_slides)); ?>'>
 
             <!-- LEFT CONTENT -->
-            <div class="circular-content relative z-10">
+            <div class="circular-content relative z-10 md:order-1 order-2">
 
                 <h3 id="circularTitle" class="mb-5 text-xl font-bold leading-tight text-title_Clr sm:text-2xl">
                     <?php echo esc_html($circular_slides[0]['title']); ?>
@@ -103,7 +103,7 @@ $circular_slides = [
             </div>
 
             <!-- RIGHT CIRCULAR SLIDER -->
-            <div class="circular-visual relative mx-auto w-full">
+            <div class="circular-visual relative mx-auto w-full md:order-2 order-1">
 
                 <!-- CSS Circle Outline -->
                 <div class="circular-outline"></div>

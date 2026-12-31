@@ -15,7 +15,7 @@
         </div>
 
         <!-- Right Stats -->
-        <div class="md:w-1/2 w-full flex md:flex-row flex-col sm:gap-7 gap-3 justify-between">
+        <div class="md:w-1/2 w-full hidden md:flex md:flex-row flex-col sm:gap-7 gap-3 justify-between">
             <div class="count_box">
                 <span></span>
                 <p class="title">

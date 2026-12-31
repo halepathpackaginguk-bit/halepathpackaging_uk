@@ -62,7 +62,7 @@ if (!empty($categories) && is_array($categories)):
                                 class="group h-full overflow-hidden rounded-xl border border-secondary/20 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-md">
                                 <!-- Product Image -->
                                 <a href="<?php echo esc_url($category_url); ?>"
-                                    class="relative block h-[125px] overflow-hidden bg-secondary/10 sm:h-[220px] lg:h-[250px]"
+                                    class="relative block h-[250px] overflow-hidden bg-secondary/10 sm:h-[220px] lg:h-[250px]"
                                     aria-label="<?php echo esc_attr($category_title); ?>">
                                     <img src="<?php echo esc_url($category_image); ?>"
                                         alt="<?php echo esc_attr($category_title); ?>" loading="lazy"

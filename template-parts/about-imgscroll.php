@@ -34,7 +34,7 @@ $images = [
                     <span class="sub_title_line"></span>
                 </p>
                 <!-- Heading -->
-                <h2 class="h2 md:!text-left text-center">
+                <h2 class="h2 !text-left">
                     Trusted Custom Packaging UK Manufacturers
                 </h2>
 

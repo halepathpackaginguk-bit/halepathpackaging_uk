@@ -204,3 +204,78 @@
         }
     });
 })(jQuery);
+
+
+jQuery(document).ready(function ($) {
+    $('.brand-logo-slider').slick({
+        slidesToShow: 5,
+        slidesToScroll: 1,
+        infinite: true,
+        autoplay: false,
+        autoplaySpeed: 2000,
+        speed: 800,
+        arrows: true,
+        dots: false,
+        pauseOnHover: true,
+        swipeToSlide: true,
+        responsive: [
+            {
+                breakpoint: 1024,
+                settings: {
+                    slidesToShow: 4
+                }
+            },
+            {
+                breakpoint: 768,
+                settings: {
+                    slidesToShow: 3
+                }
+            },
+            {
+                breakpoint: 480,
+                settings: {
+                    slidesToShow: 2
+                }
+            }
+        ]
+    });
+});
+
+
+jQuery(document).ready(function ($) {
+
+    $('.finishing-products-slider').slick({
+        slidesToShow: 4,
+        slidesToScroll: 1,
+        infinite: true,
+        autoplay: false,
+        autoplaySpeed: 3000,
+        speed: 600,
+        arrows: true,
+        dots: false,
+        pauseOnHover: true,
+        adaptiveHeight: false,
+
+        responsive: [
+            {
+                breakpoint: 1024,
+                settings: {
+                    slidesToShow: 3
+                }
+            },
+            {
+                breakpoint: 768,
+                settings: {
+                    slidesToShow: 2
+                }
+            },
+            {
+                breakpoint: 480,
+                settings: {
+                    slidesToShow: 1
+                }
+            }
+        ]
+    });
+
+});
