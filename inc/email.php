@@ -8,17 +8,22 @@ add_action('wp_ajax_nopriv_send_quote_form', 'handle_quote_form');
 
 function handle_quote_form() {
 
+    // Verify nonce
+    if ( ! isset( $_POST['quote_nonce'] ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['quote_nonce'] ) ), 'quote_form_action' ) ) {
+        wp_send_json_error( 'Security check failed' );
+    }
+
     // Sanitize fields
-    $name   = sanitize_text_field($_POST['name']);
-    $phone  = sanitize_text_field($_POST['phone']);
-    $email  = sanitize_email($_POST['email']);
-    $product = sanitize_text_field($_POST['product']);
-    $colors = sanitize_text_field($_POST['colors']);
-    $length = sanitize_text_field($_POST['length']);
-    $width  = sanitize_text_field($_POST['width']);
-    $depth  = sanitize_text_field($_POST['depth']);
-    $unit   = sanitize_text_field($_POST['unit']);
-    $message = sanitize_textarea_field($_POST['message']);
+    $name   = sanitize_text_field( $_POST['fullname'] ?? $_POST['name'] ?? '' );
+    $phone  = sanitize_text_field( $_POST['phone'] );
+    $email  = sanitize_email( $_POST['email'] );
+    $product = sanitize_text_field( $_POST['product'] );
+    $colors = sanitize_text_field( $_POST['colors'] ?? '' );
+    $length = sanitize_text_field( $_POST['length'] ?? '' );
+    $width  = sanitize_text_field( $_POST['width'] ?? '' );
+    $depth  = sanitize_text_field( $_POST['depth'] ?? '' );
+    $unit   = sanitize_text_field( $_POST['unit'] ?? '' );
+    $message = sanitize_textarea_field( $_POST['message'] );
 
    $attachments = array();
 

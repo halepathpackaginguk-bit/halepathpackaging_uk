@@ -379,7 +379,7 @@ footer ul li a span.marker {
 
 /* Scrollable info boxes */
 .scrollContent {
-  @apply overflow-y-auto px-[18px] h-[640px];
+  @apply overflow-y-auto px-[18px] sm:h-[640px] h-full;
 }
 
 /* Scrollbar styling */
@@ -512,7 +512,7 @@ footer ul li a span.marker {
 .desc_content table tr td,
 .cat_info_box table tr td,
 .cat_info_box table tr th {
-  @apply p-4 border border-title_Clr/20;
+  @apply md:p-4 p-2 md:text-base text-sm border border-title_Clr/20;
 }
 
 .corru_content h5 {
@@ -533,7 +533,10 @@ footer ul li a span.marker {
 }
 
 .cat_info_box ul {
-  @apply list-disc list-inside;
+  @apply list-disc list-inside text-center md:text-left;
+}
+.cat_info_box p{
+  @apply text-center md:text-left;
 }
 
 .corru_content p {

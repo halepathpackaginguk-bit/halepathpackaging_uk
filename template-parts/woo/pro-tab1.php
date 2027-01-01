@@ -58,8 +58,8 @@
                 <h2 class="text-[#111827] mt-5 md:mt-0 font-bold text-3xl text-center md:text-left mb-4">
                     <?php echo $product_info_box2_title; ?>
                 </h2>
-                <p class="mb-7 text-center md:text-left"><?php echo $product_info_box2_description; ?>
-                </p>
+                <div class="mb-7 text-center md:text-left"><?php echo $product_info_box2_description; ?>
+                </div>
             </div>
             <a class="py-[9px] px-[41px] text-white bg-[#1C2E42] rounded-md" href="/get-quote-now">Get Custom Quote</a>
         </div>

@@ -42,111 +42,86 @@ elseif (is_product_category()) {
                 Get Custom Quote
             </h2> -->
             <div class="<?php echo esc_attr($quote_form_class); ?>">
-                <form id="quote-form" class="grid w-full gap-2 items-center px-3 sm:px-5 py-6 md:py-10" method="POST"
-                    enctype="multipart/form-data">
-                    <div class="w-full gap-2.5">
-                        <!-- Name + Phone -->
-                        <section class="grid grid-cols-2 gap-2.5">
-                            <div>
-                                <label for="name" class="text-sm font-medium hidden">Name</label>
-                                <input type="text" name="name" id="name" placeholder="Your Name" class="hale_input"
-                                    required>
-                            </div>
-                            <div>
-                                <label for="phone" class="text-sm font-medium hidden">Phone</label>
-                                <input type="tel" name="phone" id="phone" placeholder="Phone Number" class="hale_input">
-                            </div>
-                        </section>
-
-                        <!-- Email + Product -->
-                        <section class="grid grid-cols-2 gap-2.5 mt-2.5">
-                            <div>
-                                <label for="email" class="text-sm font-medium hidden">Email</label>
-                                <input type="email" name="email" id="email" placeholder="Email Address"
-                                    class="hale_input" required>
-                            </div>
-                            <div class="relative">
-                                <label for="product" class="text-sm font-medium hidden">Select Product</label>
-                                <input type="text" name="product" id="product" placeholder="product"
-                                    value="<?php echo esc_html($product_name); ?>" class="hale_input">
-                            </div>
-                        </section>
-
-                        <!-- Dimensions + Colors + Unit + Stock -->
-                        <section class="grid grid-cols-3 gap-2 mt-2.5 items-start">
-                            <div>
-                                <label for="length" class="text-sm font-medium hidden">Length</label>
-                                <input type="number" name="length" id="length" placeholder="Length" class="hale_input">
-                            </div>
-                            <div>
-                                <label for="width" class="text-sm font-medium hidden">Width</label>
-                                <input type="number" name="width" id="width" placeholder="Width" class="hale_input">
-                            </div>
-                            <div>
-                                <label for="depth" class="text-sm font-medium hidden">Depth</label>
-                                <input type="number" name="depth" id="depth" placeholder="Depth" class="hale_input">
-                            </div>
-                        </section>
-
-                        <section class="grid grid-cols-3 gap-2 mt-2.5">
-                            <div class="relative">
-                                <label for="colors" class="text-sm font-medium hidden">Select Colors</label>
-                                <select name="colors" id="colors" class="hale_input h-full appearance-none">
-
-                                    <option value="1">1 Color</option>
-                                    <option value="2">2 Colors</option>
-                                    <option value="3">3 Colors</option>
-                                    <option value="4">4 Colors</option>
-                                    <option value="5">5 Colors</option>
-                                </select>
-
-                            </div>
-
-                            <div class="relative">
-                                <label for="unit" class="text-sm font-medium hidden">Quantity</label>
-                                <input type="number" name="unit" id="unit" placeholder="Quantity" class="hale_input" />
-
-                            </div>
-                            <!-- <div>
-                                <input type="file" id="fileInput" name="file" style="display:none;">
-                                <button type="button" id="uploadBtn"
-                                    class="flex items-center text-nowrap whitespace-nowrap justify-center px-12 py-3 font-medium text-white bg-[#53B6C9] hover:bg-secondary-dark rounded-full">
-                                    Attached File
-                                </button>
-                            </div>
-
-                         
-                            <p id="fileName"></p> -->
-
-
-                            <!-- <input type="file"  id="file" name="file"> -->
-
-
-                        </section>
-
-                        <!-- Message -->
-                        <section class="col-span-2 md:col-span-1 mt-2.5">
-                            <textarea name="message" id="message" rows="3" placeholder="Write Your Message..."
-                                class="hale_input rounded-[20px]! h-[141px]"></textarea>
-                        </section>
-
-                        <!-- Agree Checkbox -->
-                        <div class="flex gap-2 mt-3 items-center">
-                            <input type="checkbox" name="agree" id="agree" class="p-2 w-4 h-4" required>
-                            <label for="agree" class="cursor-pointer text-sm">
-                                I Agree that my data is <strong>collected and Stored.</strong>
+                <form id="quote-form"
+                    method="POST"
+                    class="grid w-full gap-4 items-center mt-5 bg-white/5 backdrop-blur-[10px] md:p-8 p-6 rounded-[19px]">
+                    <?php wp_nonce_field( 'quote_form_action', 'quote_nonce' ); ?>
+                    <div class="w-full flex md:flex-row flex-col gap-4">
+                        <div class="form_row">
+                            <label for="fullname" class="hidden">
+                                Full Name
                             </label>
+                            <input class="hale_input" type="text" name="fullname" id="fullname" required
+                                placeholder="Full Name" />
+                        </div>
+                        <div class="form_row">
+                            <label for="phone" class="hidden">
+                                Your Contact
+                            </label>
+                            <input class="hale_input" type="tel" name="phone" id="phone" required placeholder="Your Contact" />
                         </div>
                     </div>
-
-                    <!-- Submit Button -->
-                    <section class="flex items-center gap-2 justify-between mt-2.5">
-                        <div class="w-full">
-                            <button type="submit" class="btn_secondry w-full">
-                                SUBMIT
-                            </button>
+                    <div class="w-full flex md:flex-row flex-col gap-4">
+                        <div class="form_row">
+                            <label for="email" class="hidden">
+                                Email Address
+                            </label>
+                            <input class="hale_input" type="email" name="email" id="email" required
+                                placeholder="Email Address" />
                         </div>
-                    </section>
+                        <div class="form_row">
+                            <label for="product" class="hidden">
+                                Cosmetics Packaging
+                            </label>
+
+                            <select class="hale_input" name="product" id="product">
+                                <option value="">Select the Product</option>
+
+                                <?php
+                                $args = array(
+                                    'post_type' => 'product',
+                                    'posts_per_page' => -1,
+                                    'post_status' => 'publish'
+                                );
+
+                                $products = get_posts($args);
+
+                                foreach ($products as $post) {
+                                    setup_postdata($post);
+
+                                    $product = wc_get_product($post->ID);
+
+                                    echo '<option value="' . esc_attr($product->get_name()) . '">'
+                                        . esc_html($product->get_name()) .
+                                        '</option>';
+                                }
+
+                                wp_reset_postdata();
+                                ?>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="w-full">
+                        <label for="message" class="hidden">
+                            Your Message
+                        </label>
+                        <textarea class="hale_input rounded-[19px]! !min-h-[170px] md:pt-2" id="message" name="message"
+                            rows="3" placeholder="Write Your Message..."></textarea>
+                    </div>
+                    <div class="w-full">
+                        <input type="checkbox"
+                            class="bg-transparent px-7  border-2 border-white focus:border-secondary outline-white mr-2"
+                            name="acceptance" id="acceptance" required />
+                        <label for="acceptance"
+                            class="md:text-lg md:md:leading-[56px] text-sm font-normal text-txt_Clr inline-block">
+                            I Agree that my data is collected and Stored.
+                        </label>
+                    </div>
+                    <div class="w-full">
+                        <button type="submit" class="form_btn">
+                            SUBMIT
+                        </button>
+                    </div>
                 </form>
             </div>
         </div>
@@ -190,13 +165,13 @@ elseif (is_product_category()) {
                                 <label for="quantity" class="text-sm font-medium hidden">Quantity</label>
                                 <select name="quantity" id="quantity" class="hale_input h-full appearance-none"
                                     required>
-                                    <?php if (has_term('flexible-packaging', 'product_cat', get_the_ID())) : ?>
-                                    <option value="10000">10000</option>
-                                    <option value="20000">20000</option>
+                                    <?php if (has_term('flexible-packaging', 'product_cat', get_the_ID())): ?>
+                                        <option value="10000">10000</option>
+                                        <option value="20000">20000</option>
 
-                                    <?php else : ?>
-                                    <option value="10000">10000</option>
-                                    <option value="20000">20000</option>
+                                    <?php else: ?>
+                                        <option value="10000">10000</option>
+                                        <option value="20000">20000</option>
                                     <?php endif; ?>
                                 </select>
 
@@ -212,17 +187,18 @@ elseif (is_product_category()) {
                                     class="absolute right-4 top-1/2 text-xl text-gray-500 -translate-y-1/2 fa fa-chevron-down"></i>
                             </div>
                         </section>
-                    <?php
-                    $hale_base_price   = halepath_get_product_base_price();
-                    $hale_unit_price   = wc_format_decimal($hale_base_price, wc_get_price_decimals());
-                    $hale_old_price    = '0.10';
-                    ?>
-                    <p id="price-display" data-price="<?php echo esc_attr($hale_base_price); ?>"
-                        style="margin-top:20px; font-size:16px;">
-                        <strong>Price:</strong>
-                        <del class="line-through text-gray-500 mr-1" aria-label="Old price">£<?php echo esc_html($hale_old_price); ?></del>
-                        <span class="font-semibold">£<?php echo esc_html($hale_unit_price); ?></span> per unit
-                    </p>
+                        <?php
+                        $hale_base_price = halepath_get_product_base_price();
+                        $hale_unit_price = wc_format_decimal($hale_base_price, wc_get_price_decimals());
+                        $hale_old_price = '0.10';
+                        ?>
+                        <p id="price-display" data-price="<?php echo esc_attr($hale_base_price); ?>"
+                            style="margin-top:20px; font-size:16px;">
+                            <strong>Price:</strong>
+                            <del class="line-through text-gray-500 mr-1"
+                                aria-label="Old price">£<?php echo esc_html($hale_old_price); ?></del>
+                            <span class="font-semibold">£<?php echo esc_html($hale_unit_price); ?></span> per unit
+                        </p>
                     </div>
                     <!-- Submit Button -->
                     <section class="flex items-center gap-2 justify-between mt-2.5">
@@ -249,7 +225,7 @@ elseif (is_product_category()) {
                 </form>
             </div>
         </div>
-        
+
     </div>
 </section>
 
@@ -257,140 +233,122 @@ elseif (is_product_category()) {
 
 
 <script>
-document.addEventListener('DOMContentLoaded', function() {
+    document.addEventListener('DOMContentLoaded', function() {
 
-    /* ========= TAB SWITCHING ========= */
+        /* ========= TAB SWITCHING ========= */
 
-    const tabButtons = document.querySelectorAll('.form_tab-btn');
-    const tabPanels = document.querySelectorAll('.form_tab-panel');
+        const tabButtons = document.querySelectorAll('.form_tab-btn');
+        const tabPanels = document.querySelectorAll('.form_tab-panel');
 
-    function openTab(tabId) {
-        tabPanels.forEach(panel => panel.classList.add('hidden'));
-        tabButtons.forEach(btn => btn.classList.remove('form_tab_active'));
+        function openTab(tabId) {
+            tabPanels.forEach(panel => panel.classList.add('hidden'));
+            tabButtons.forEach(btn => btn.classList.remove('form_tab_active'));
 
-        const activePanel = document.getElementById(tabId);
-        const activeBtn = document.querySelector(`.form_tab-btn[data-tab="${tabId}"]`);
+            const activePanel = document.getElementById(tabId);
+            const activeBtn = document.querySelector(`.form_tab-btn[data-tab="${tabId}"]`);
 
-        if (activePanel) activePanel.classList.remove('hidden');
-        if (activeBtn) activeBtn.classList.add('form_tab_active');
-    }
-
-    if (tabButtons.length > 0) {
-        openTab(tabButtons[0].dataset.tab);
-    }
-
-    tabButtons.forEach(button => {
-        button.addEventListener('click', function() {
-            openTab(this.dataset.tab);
-        });
-    });
-
-
-    /* ========= QUOTE FORM PRICE CALCULATION ========= */
-
-    const quoteForm = document.getElementById('quote-form');
-    const quotePriceDisplay = document.getElementById('quote-price-display');
-
-    if (quoteForm) {
-
-        const length = quoteForm.querySelector('#length');
-        const width = quoteForm.querySelector('#width');
-        const depth = quoteForm.querySelector('#depth');
-        const colors = quoteForm.querySelector('#colors');
-        const stock = quoteForm.querySelector('#stock');
-
-        function calculateQuotePrice() {
-
-            const basePrice = parseFloat(quotePriceDisplay.dataset.basePrice) || 0;
-
-            const l = parseFloat(length.value) || 0;
-            const w = parseFloat(width.value) || 0;
-            const d = parseFloat(depth.value) || 0;
-            const c = parseInt(colors.value) || 1;
-            const s = parseInt(stock.value) || 1;
-
-            // ===== CUSTOM LOGIC =====
-            let base = (l + w + d); // size factor
-            let colorCost = c * 5;
-            let stockCost = s * 0;
-
-            // ✅ ADD BASE PRICE HERE
-            let total = basePrice + (base * colorCost) + stockCost;
-
-            // ✅ If no input yet → show base price only
-            if (l === 0 && w === 0 && d === 0) {
-                quotePriceDisplay.innerHTML =
-                    `<strong>Estimated Price:</strong> £${parseFloat(basePrice).toFixed(2)}`;
-                return basePrice;
-            }
-
-            if (quotePriceDisplay) {
-                quotePriceDisplay.innerHTML =
-                    `<strong>Estimated Price:</strong> £${total.toFixed(2)}`;
-            }
-
-            return total;
+            if (activePanel) activePanel.classList.remove('hidden');
+            if (activeBtn) activeBtn.classList.add('form_tab_active');
         }
-        // trigger on change
-        [length, width, depth, colors, stock].forEach(el => {
-            if (el) el.addEventListener('input', calculateQuotePrice);
-        });
 
-        // ===== ADD TO FORMDATA =====
-        quoteForm.addEventListener('submit', function(e) {
+        if (tabButtons.length > 0) {
+            openTab(tabButtons[0].dataset.tab);
+        }
 
-            e.preventDefault();
-
-            const formData = new FormData(this);
-            const data = {};
-
-            const totalPrice = calculateQuotePrice();
-
-            formData.append('quote_price', totalPrice);
-
-            formData.forEach((value, key) => {
-                data[key] = value;
+        tabButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                openTab(this.dataset.tab);
             });
-
-            console.log('Quote Form Submitted');
-            console.log(data);
         });
-    }
-    /* ========= FORM DATA CONSOLE TEST ========= */
 
-    const forms = document.querySelectorAll('#sizes-form');
 
-    forms.forEach(form => {
-        form.addEventListener('submit', function(e) {
+        /* ========= QUOTE FORM PRICE CALCULATION ========= */
 
-            e.preventDefault();
+        const quoteForm = document.getElementById('quote-form');
+        const quotePriceDisplay = document.getElementById('quote-price-display');
 
-            const formData = new FormData(this);
-            const data = {};
+        if (quoteForm) {
 
-            // ===== GET TOTAL PRICE =====
-            const priceDisplay = document.getElementById('price-display');
-            const quantitySelect = document.getElementById('quantity');
+            const length = quoteForm.querySelector('#length');
+            const width = quoteForm.querySelector('#width');
+            const depth = quoteForm.querySelector('#depth');
+            const colors = quoteForm.querySelector('#colors');
+            const stock = quoteForm.querySelector('#stock');
 
-            let totalPrice = 0;
+            function calculateQuotePrice() {
 
-            if (priceDisplay && quantitySelect) {
-                const basePrice = parseFloat(priceDisplay.dataset.price) || 0;
-                const qty = parseInt(quantitySelect.value) || 1;
-                totalPrice = (basePrice * qty).toFixed(2);
+                const basePrice = parseFloat(quotePriceDisplay.dataset.basePrice) || 0;
 
-                // ADD TO FORMDATA
-                formData.set('total_price', totalPrice);
+                const l = parseFloat(length.value) || 0;
+                const w = parseFloat(width.value) || 0;
+                const d = parseFloat(depth.value) || 0;
+                const c = parseInt(colors.value) || 1;
+                const s = parseInt(stock.value) || 1;
+
+                // ===== CUSTOM LOGIC =====
+                let base = (l + w + d); // size factor
+                let colorCost = c * 5;
+                let stockCost = s * 0;
+
+                // ✅ ADD BASE PRICE HERE
+                let total = basePrice + (base * colorCost) + stockCost;
+
+                // ✅ If no input yet → show base price only
+                if (l === 0 && w === 0 && d === 0) {
+                    quotePriceDisplay.innerHTML =
+                        `<strong>Estimated Price:</strong> £${parseFloat(basePrice).toFixed(2)}`;
+                    return basePrice;
+                }
+
+                if (quotePriceDisplay) {
+                    quotePriceDisplay.innerHTML =
+                        `<strong>Estimated Price:</strong> £${total.toFixed(2)}`;
+                }
+
+                return total;
             }
-
-            // convert to object (for debug)
-            formData.forEach((value, key) => {
-                data[key] = value;
+            // trigger on change
+            [length, width, depth, colors, stock].forEach(el => {
+                if (el) el.addEventListener('input', calculateQuotePrice);
             });
 
-            console.log('Form Submitted:', this.id);
-            console.log(data);
+
+        }
+        /* ========= FORM DATA CONSOLE TEST ========= */
+
+        const forms = document.querySelectorAll('#sizes-form');
+
+        forms.forEach(form => {
+            form.addEventListener('submit', function(e) {
+
+                e.preventDefault();
+
+                const formData = new FormData(this);
+                const data = {};
+
+                // ===== GET TOTAL PRICE =====
+                const priceDisplay = document.getElementById('price-display');
+                const quantitySelect = document.getElementById('quantity');
+
+                let totalPrice = 0;
+
+                if (priceDisplay && quantitySelect) {
+                    const basePrice = parseFloat(priceDisplay.dataset.price) || 0;
+                    const qty = parseInt(quantitySelect.value) || 1;
+                    totalPrice = (basePrice * qty).toFixed(2);
+
+                    // ADD TO FORMDATA
+                    formData.set('total_price', totalPrice);
+                }
+
+                // convert to object (for debug)
+                formData.forEach((value, key) => {
+                    data[key] = value;
+                });
+
+                console.log('Form Submitted:', this.id);
+                console.log(data);
+            });
         });
     });
-});
 </script>
