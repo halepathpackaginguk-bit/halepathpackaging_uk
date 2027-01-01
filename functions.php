@@ -203,7 +203,9 @@ function halepath_needs_slider_assets()
 		|| (function_exists('is_product_taxonomy') && is_product_taxonomy()) // product category/tag archives
 		|| is_front_page()
 		|| is_page_template('home.php')
-		|| is_page_template('temp-contact.php'); // includes home-reviews slider
+		|| is_page_template('temp-contact.php') // includes home-reviews slider
+		|| is_page_template('temp-products.php')   // product grid → mobile slick slider
+		|| is_page_template('temp-productbypage.php'); // product grid → mobile slick slider
 
 	return (bool) apply_filters('halepath_needs_slider_assets', $needs);
 }

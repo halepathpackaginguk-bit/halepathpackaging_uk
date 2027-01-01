@@ -321,3 +321,45 @@ jQuery(document).ready(function ($) {
     $(window).on('resize orientationchange', initClientSlider);
 
 });
+
+
+// ==========================================
+// PRODUCT GRID SLIDER — Mobile only
+// Desktop: CSS grid (same as before)
+// Mobile: Slick slider (1 slide at a time)
+// ==========================================
+jQuery(document).ready(function ($) {
+    const $gridSlider = $('.product-grid-slider');
+
+    if (!$gridSlider.length) {
+        return;
+    }
+
+    function initProductGridSlider() {
+        if ($(window).width() < 768) {
+            if (!$gridSlider.hasClass('slick-initialized')) {
+                $gridSlider.slick({
+                    slidesToShow: 1,
+                    slidesToScroll: 1,
+                    infinite: true,
+                    autoplay: false,
+                    autoplaySpeed: 3000,
+                    speed: 600,
+                    arrows: true,
+                    dots: false,
+                    pauseOnHover: true,
+                    swipeToSlide: true,
+                    draggable: true
+                });
+            }
+        } else {
+            if ($gridSlider.hasClass('slick-initialized')) {
+                $gridSlider.slick('unslick');
+            }
+        }
+    }
+
+    initProductGridSlider();
+
+    $(window).on('resize orientationchange', initProductGridSlider);
+});
