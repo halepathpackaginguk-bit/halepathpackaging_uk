@@ -42,3 +42,4 @@ $id_suffix = wp_unique_id();
 	<input type="hidden" name="paged" value="1" />
 	<?php wc_query_string_form_fields( null, array( 'orderby', 'submit', 'paged', 'product-page' ) ); ?>
 </form>
+<div class="clear"></div>
